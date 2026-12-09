@@ -282,7 +282,7 @@ Di dalam setiap sel radius tersebut, sistem menetapkan satu orang warga pemegang
 Salah satu hambatan utama dalam pembangunan pusat data kecerdasan buatan konvensional adalah konsumsi energi listrik yang sangat masif. Namun, karena arsitektur Siskamling Digital mengandalkan komputasi tepi (edge computing) terdistribusi dan model bahasa terkompresi (quantized SLM), beban komputasi berat tidak menumpuk pada satu fasilitas raksasa.
 
 Mengacu pada standar efisiensi energi pusat data global yang dirumuskan oleh ***The Green Grid*** melalui metrik Power Usage Effectiveness (PUE) (*Belady et al., 2008*), perhitungan daya listrik nasional dibagi menjadi beban komputasi murni (IT Load) dan total daya fasilitas termasuk sistem pendingin serta cadangan kelistrikan (dengan asumsi rata-rata PUE nasional sebesar 1,5).
-
+```
 | Tingkatan Infrastruktur | Volume Simpul | Daya per Titik | Total Daya Murni (IT Load) | Total Daya Fasilitas (PUE 1,5) |
 | :--- | ---: | ---: | ---: | ---: |
 | **Tingkat 1: Provinsi** (Regional Data Center Tier-3) | 38 titik | 2.000.000 W (2 MW) | 76,00 MW | 114,00 MW |
@@ -291,7 +291,7 @@ Mengacu pada standar efisiensi energi pusat data global yang dirumuskan oleh ***
 | **Tingkat 4: Desa/Kelurahan** (Guardian Node Mini-PC) | 83.763 titik | 20 W | 1,68 MW | 2,51 MW |
 | **Tingkat 5: Dusun/Radius** (Perangkat Relawan Acak) | 250.000 titik | 5 W (rata-rata) | 1,25 MW | 1,88 MW |
 | **TOTAL KEBUTUHAN NASIONAL** | **341.603 Simpul** | **—** | **115,56 MW (0,116 GW)** | **173,34 MW (0,173 GW)** |
-
+```
 Berdasarkan tabel kalkulasi di atas, total daya puncak yang dibutuhkan untuk menghidupkan seluruh sistem pertahanan siber dari pusat hingga 250.000 titik radius dusun hanya sebesar 173,34 Mega Watt (0,173 GW). Angka ini jauh berada di bawah kapasitas pusat data komersial terpasang di Indonesia maupun proyeksi pertumbuhan pusat data nasional yang melampaui 3 GW pada tahun 2030. Lebih jauh, kebutuhan daya pada Tingkat 4 dan Tingkat 5 sebesar 4,39 MW dapat dipasok secara mandiri di luar jaringan utama (off-grid) melalui integrasi Pembangkit Listrik Tenaga Surya (PLTS) mikro berkapasitas 100 Wp per desa, sejalan dengan program transisi energi pedesaan nasional.
 
 ### 4.2 Estimasi Biaya Investasi Awal (CAPEX) dan Operasional (OPEX)
