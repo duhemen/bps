@@ -283,7 +283,6 @@ Salah satu hambatan utama dalam pembangunan pusat data kecerdasan buatan konvens
 
 Mengacu pada standar efisiensi energi pusat data global yang dirumuskan oleh ***The Green Grid*** melalui metrik Power Usage Effectiveness (PUE) (*Belady et al., 2008*), perhitungan daya listrik nasional dibagi menjadi beban komputasi murni (IT Load) dan total daya fasilitas termasuk sistem pendingin serta cadangan kelistrikan (dengan asumsi rata-rata PUE nasional sebesar 1,5).
 
-```
                                                                                                                                Total Daya
 	                                                  Volume                                           Total Daya              Fasilitas (PUE
 Tingkatan Infrastruktur                               Simpul	           Daya per Titik	           Murni (IT Load)         1,5)
@@ -300,7 +299,6 @@ Tingkat 4: Desa/Kelurahan (Guardian Node Mini-PC)	  83.763 titik	       20 W	   
 Tingkat 5: Dusun/Radius (Perangkat Relawan Acak)	  250.000 titik	       5 W (rata-rata)	           1,25 MW	               1,88 MW
 
 TOTAL KEBUTUHAN NASIONAL	                          341.603 Simpul	   —	                       115,56 MW (0,116 GW)	   173,34 MW (0,173 GW)
-```
 
 Berdasarkan tabel kalkulasi di atas, total daya puncak yang dibutuhkan untuk menghidupkan seluruh sistem pertahanan siber dari pusat hingga 250.000 titik radius dusun hanya sebesar 173,34 Mega Watt (0,173 GW). Angka ini jauh berada di bawah kapasitas pusat data komersial terpasang di Indonesia maupun proyeksi pertumbuhan pusat data nasional yang melampaui 3 GW pada tahun 2030. Lebih jauh, kebutuhan daya pada Tingkat 4 dan Tingkat 5 sebesar 4,39 MW dapat dipasok secara mandiri di luar jaringan utama (off-grid) melalui integrasi Pembangkit Listrik Tenaga Surya (PLTS) mikro berkapasitas 100 Wp per desa, sejalan dengan program transisi energi pedesaan nasional.
 
@@ -310,7 +308,6 @@ Untuk mengukur kelayakan fiskal, pembiayaan proyek ini dipisahkan menjadi belanj
 
 #### A. Rincian Belanja Modal Awal (CAPEX)
 
-```
 Komponen Investasi Infrastruktur	                               Volume	        Estimasi Harga Satuan	  Total Anggaran (Rupiah)
 1. Data Center Provinsi (Konstruksi Tier-3 & Server AI 2 MW)	   38 titik	        Rp300,00 Miliar	          Rp11,40 Triliun
 2. Modular Micro-DC Kab/Kota (Kontainer Server 50 kW + Genset)	   514 titik	    Rp3,50 Miliar	          Rp1,80 Triliun
@@ -319,7 +316,6 @@ Komponen Investasi Infrastruktur	                               Volume	        E
 5. Relawan Dusun (Smartphone RAM 8 GB + Modul Coaching)	           250.000 titik	Rp3,50 Juta	              Rp875,00 Miliar
 6. Riset Core AI, Standar Geo-ANSI & Integrasi Satelit 3T	       1 Ekosistem	    Rp2,00 Triliun	          Rp2,00 Triliun
 TOTAL ESTIMASI INVESTASI AWAL (CAPEX)	                           —	            —	                      Rp17,84 Triliun
-```
 
 #### B. Rincian Belanja Operasional Tahunan (OPEX)
 
