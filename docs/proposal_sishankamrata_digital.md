@@ -282,7 +282,6 @@ Di dalam setiap sel radius tersebut, sistem menetapkan satu orang warga pemegang
 Salah satu hambatan utama dalam pembangunan pusat data kecerdasan buatan konvensional adalah konsumsi energi listrik yang sangat masif. Namun, karena arsitektur Siskamling Digital mengandalkan komputasi tepi (edge computing) terdistribusi dan model bahasa terkompresi (quantized SLM), beban komputasi berat tidak menumpuk pada satu fasilitas raksasa.
 
 Mengacu pada standar efisiensi energi pusat data global yang dirumuskan oleh ***The Green Grid*** melalui metrik Power Usage Effectiveness (PUE) (*Belady et al., 2008*), perhitungan daya listrik nasional dibagi menjadi beban komputasi murni (IT Load) dan total daya fasilitas termasuk sistem pendingin serta cadangan kelistrikan (dengan asumsi rata-rata PUE nasional sebesar 1,5).
-<div align="left">
 
 ```
                                                                                                                                Total Daya
@@ -302,7 +301,6 @@ Tingkat 5: Dusun/Radius (Perangkat Relawan Acak)	  250.000 titik	       5 W (rat
 
 TOTAL KEBUTUHAN NASIONAL	                          341.603 Simpul	   —	                       115,56 MW (0,116 GW)	   173,34 MW (0,173 GW)
 ```
-</div>
 
 Berdasarkan tabel kalkulasi di atas, total daya puncak yang dibutuhkan untuk menghidupkan seluruh sistem pertahanan siber dari pusat hingga 250.000 titik radius dusun hanya sebesar 173,34 Mega Watt (0,173 GW). Angka ini jauh berada di bawah kapasitas pusat data komersial terpasang di Indonesia maupun proyeksi pertumbuhan pusat data nasional yang melampaui 3 GW pada tahun 2030. Lebih jauh, kebutuhan daya pada Tingkat 4 dan Tingkat 5 sebesar 4,39 MW dapat dipasok secara mandiri di luar jaringan utama (off-grid) melalui integrasi Pembangkit Listrik Tenaga Surya (PLTS) mikro berkapasitas 100 Wp per desa, sejalan dengan program transisi energi pedesaan nasional.
 
@@ -311,8 +309,6 @@ Berdasarkan tabel kalkulasi di atas, total daya puncak yang dibutuhkan untuk men
 Untuk mengukur kelayakan fiskal, pembiayaan proyek ini dipisahkan menjadi belanja modal satu kali (Capital Expenditure / CAPEX) dan belanja operasional rutin tahunan (Operational Expenditure / OPEX) berdasarkan standar harga perangkat keras industri dan tarif dasar listrik tahun 2026.
 
 #### A. Rincian Belanja Modal Awal (CAPEX)
-
-<div align="left">
 
 ```
 Komponen Investasi Infrastruktur	                               Volume	        Estimasi Harga Satuan	  Total Anggaran (Rupiah)
@@ -324,7 +320,6 @@ Komponen Investasi Infrastruktur	                               Volume	        E
 6. Riset Core AI, Standar Geo-ANSI & Integrasi Satelit 3T	       1 Ekosistem	    Rp2,00 Triliun	          Rp2,00 Triliun
 TOTAL ESTIMASI INVESTASI AWAL (CAPEX)	                           —	            —	                      Rp17,84 Triliun
 ```
-</div>
 
 #### B. Rincian Belanja Operasional Tahunan (OPEX)
 
