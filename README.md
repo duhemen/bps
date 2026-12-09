@@ -42,7 +42,7 @@ Gagasan ini dirancang untuk menjawab dua tantangan utama ruang digital Indonesia
 ---
 
 ## 📂 Struktur Dokumen
-* 📄 **[Naskah Proposal Lengkap (`docs/PROPOSAL_SISKAMLING_DIGITAL.md`)](docs/proposal_sishankamrata_digital.md)** — Berisi Kata Pengantar, Bab I–V (Landasan Ilmiah, Arsitektur Teknis, Kalkulasi Daya & Anggaran, Peta Jalan 5 Tahun), Daftar Pustaka, hingga Epilog.
+* 📄 **[Naskah Proposal Lengkap (`docs/proposal_sishankamrata_digital.md`)](docs/proposal_sishankamrata_digital.md)** — Berisi Kata Pengantar, Bab I–V (Landasan Ilmiah, Arsitektur Teknis, Kalkulasi Daya & Anggaran, Peta Jalan 5 Tahun), Daftar Pustaka, hingga Epilog.
 
 ---
 
