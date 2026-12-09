@@ -285,20 +285,20 @@ Mengacu pada standar efisiensi energi pusat data global yang dirumuskan oleh ***
 <div align="left">
 
 ```
-                                                                                                                         Total Daya
-	                                                  Volume                                       Total Daya              Fasilitas (PUE
-Tingkatan Infrastruktur                             Simpul	           Daya per Titik	           Murni (IT Load)         1,5)
+                                                                                                                               Total Daya
+	                                                  Volume                                           Total Daya              Fasilitas (PUE
+Tingkatan Infrastruktur                               Simpul	           Daya per Titik	           Murni (IT Load)         1,5)
                                                      
-Tingkat 1: Provinsi (Regional                       38 titik           2.000.000 W (2 MW)	       76,00 MW	               114,00 MW
+Tingkat 1: Provinsi (Regional                         38 titik             2.000.000 W (2 MW)	       76,00 MW	               114,00 MW
 Data Center Tier-3)		
 
-Tingkat 2: Kab/Kota (Modular Micro-DC)	            514 titik	         50.000 W (50 kW)	         25,70 MW	               38,55 MW
+Tingkat 2: Kab/Kota (Modular Micro-DC)	              514 titik	           50.000 W (50 kW)	           25,70 MW	               38,55 MW
 
-Tingkat 3: Kecamatan (Ruggedized Edge Server)	      7.288 titik	       1.500 W (1,5 kW)	         10,93 MW	               16,40 MW
+Tingkat 3: Kecamatan (Ruggedized Edge Server)	      7.288 titik	       1.500 W (1,5 kW)	           10,93 MW	               16,40 MW
 
-Tingkat 4: Desa/Kelurahan (Guardian Node Mini-PC)	  83.763 titik	     20 W	                     1,68 MW	               2,51 MW
+Tingkat 4: Desa/Kelurahan (Guardian Node Mini-PC)	  83.763 titik	       20 W	                       1,68 MW	               2,51 MW
 
-Tingkat 5: Dusun/Radius (Perangkat Relawan Acak)	  250.000 titik	     5 W (rata-rata)	         1,25 MW	               1,88 MW
+Tingkat 5: Dusun/Radius (Perangkat Relawan Acak)	  250.000 titik	       5 W (rata-rata)	           1,25 MW	               1,88 MW
 
 TOTAL KEBUTUHAN NASIONAL	                          341.603 Simpul	   —	                       115,56 MW (0,116 GW)	   173,34 MW (0,173 GW)
 ```
