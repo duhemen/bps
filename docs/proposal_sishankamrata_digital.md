@@ -316,12 +316,12 @@ Untuk mengukur kelayakan fiskal, pembiayaan proyek ini dipisahkan menjadi belanj
 
 ```
 Komponen Investasi Infrastruktur	                               Volume	        Estimasi Harga Satuan	  Total Anggaran (Rupiah)
-1. Data Center Provinsi (Konstruksi Tier-3 & Server AI 2 MW)	   38 titik	      Rp300,00 Miliar	        Rp11,40 Triliun
-2. Modular Micro-DC Kab/Kota (Kontainer Server 50 kW + Genset)	 514 titik	    Rp3,50 Miliar	          Rp1,80 Triliun
-3. Edge Server Kecamatan (Kabinet Ruggedized + UPS 8 Jam)	       7.288 titik	  Rp150,00 Juta	          Rp1,09 Triliun
-4. Posko Desa (Mini-PC ARM NPU + PLTS 100 Wp + Modem)	           83.763 titik	  Rp8,00 Juta	            Rp670,10 Miliar
-5. Relawan Dusun (Smartphone RAM 8 GB + Modul Coaching)	         250.000 titik	Rp3,50 Juta	            Rp875,00 Miliar
-6. Riset Core AI, Standar Geo-ANSI & Integrasi Satelit 3T	       1 Ekosistem	  Rp2,00 Triliun	        Rp2,00 Triliun
+1. Data Center Provinsi (Konstruksi Tier-3 & Server AI 2 MW)	   38 titik	        Rp300,00 Miliar	          Rp11,40 Triliun
+2. Modular Micro-DC Kab/Kota (Kontainer Server 50 kW + Genset)	   514 titik	    Rp3,50 Miliar	          Rp1,80 Triliun
+3. Edge Server Kecamatan (Kabinet Ruggedized + UPS 8 Jam)	       7.288 titik	    Rp150,00 Juta	          Rp1,09 Triliun
+4. Posko Desa (Mini-PC ARM NPU + PLTS 100 Wp + Modem)	           83.763 titik	    Rp8,00 Juta	              Rp670,10 Miliar
+5. Relawan Dusun (Smartphone RAM 8 GB + Modul Coaching)	           250.000 titik	Rp3,50 Juta	              Rp875,00 Miliar
+6. Riset Core AI, Standar Geo-ANSI & Integrasi Satelit 3T	       1 Ekosistem	    Rp2,00 Triliun	          Rp2,00 Triliun
 TOTAL ESTIMASI INVESTASI AWAL (CAPEX)	                           —	            —	                      Rp17,84 Triliun
 ```
 </div>
