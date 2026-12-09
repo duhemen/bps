@@ -1,9 +1,9 @@
 # 🛡️ Arsitektur Siskamling Digital
 **Doktrin Pertahanan Siber Semesta Berbasis Kecerdasan Buatan Adaptif dan Infrastruktur Kepulauan Terdesentralisasi**
 
-![Status](https://shields.io)
-![Architecture](https://shields.io)
-![Region](https://shields.io)
+![Status](https://shields.io/badge/STATUS-PROPOSAL-00FF00?style=for-the-badge&logo=statuspage&logoColor=black&labelColor=000000)
+![Architecture](https://shields.io/badge/SYSTEM-BPS-00FF00?style=for-the-badge&logo=statuspage&logoColor=black&labelColor=000000)
+![Region](https://shields.io/badge/REGION-BASE-00FF00?style=for-the-badge&logo=statuspage&logoColor=black&labelColor=000000)
 
 ---
 
