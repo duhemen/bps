@@ -1,8 +1,4 @@
-<div align="center">
-
 # KATA PENGANTAR
-</div>
-<div align="justify">
 
 Puji syukur ke hadirat Tuhan Yang Maha Esa atas rahmat dan karunia-Nya, sehingga naskah konsep strategis berjudul "Arsitektur Siskamling Digital: Doktrin Pertahanan Siber Semesta Berbasis Kecerdasan Buatan Adaptif dan Infrastruktur Kepulauan Terdesentralisasi" ini dapat disusun dengan baik.
 
@@ -16,21 +12,13 @@ Lebih jauh, proposal ini juga menyajikan kajian kelayakan teknis dan ekonomi sec
 
 Naskah ini disusun sebagai sumbangsih pemikiran strategis bagi para pemangku kebijakan, akademisi, praktisi keamanan siber, dan seluruh elemen masyarakat yang peduli terhadap kedaulatan serta perdamaian ruang digital Indonesia. Semoga gagasan dalam proposal ini dapat menjadi pijakan awal dalam mewujudkan imunitas kolektif digital bangsa yang tangguh, berdaulat, dan berakar pada jati diri Nusantara.
 
-<div align="right">
 
 Palangkaraya,   Desember 2026
 
 Penyusun
-</div>
-</div>
 
-<div align="center">
 
 # BAB I
-
-</div>
-
-<div align="justify">
 
 ## PENDAHULUAN
 
@@ -82,13 +70,7 @@ Implementasi gagasan dalam proposal ini diharapkan memberikan manfaat strategis 
 
 • Pemerataan Perlindungan Digital (Digital Inclusion). Warga di pelosok desa dengan perangkat berspesifikasi sederhana tetap mendapatkan perlindungan keamanan siber tingkat tinggi melalui dukungan simpul penjaga (guardian node) di radius tempat tinggalnya.
 
-</div>
-
-<div align="center">
-
 # BAB II
-</div>
-<div align="justify">
 
 ## LANDASAN KONSEP DAN ARSITEKTUR OTAK BOT POLISI SIBER
 
@@ -172,14 +154,8 @@ Melalui integrasi keempat lapisan tersebut, bot polisi siber beroperasi dengan p
 • *McMahan, B., Moore, E., Ramage, D., Hampson, S., & y Arcas, B. A. (2017). Communication-Efficient Learning of Deep Networks from Decentralized Data. Proceedings of the 20th International Conference on Artificial Intelligence and Statistics (AISTATS), 1273–1282.*
 
 • *Sorensen, T., Moore, J., Fisher, J., et al. (2024). A Roadmap to Pluralistic Alignment. Proceedings of the 41st International Conference on Machine Learning (ICML).*
-</div>
-
-<div align="center">
 
 # BAB III
-</div>
-
-<div align="justify>
 
 ## ARSITEKTUR INFRASTRUKTUR KEPULAUAN DAN STRATEGI SISKAMLING DIGITAL BERBASIS RADIUS
 
@@ -267,14 +243,8 @@ Di dalam setiap sel radius tersebut, sistem menetapkan satu orang warga pemegang
 • *Jacob, B., Kligys, S., Chen, B., et al. (2018). Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference. Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2704–2713.*
 
 • *Shi, W., Cao, J., Zhang, Q., Li, Y., & Xu, L. (2016). Edge Computing: Vision and Challenges. IEEE Internet of Things Journal, 3(5), 637–646.*
-</div>
-
-<div align="center">
 
 # BAB IV
-</div>
-
-<div align="justify">
 
 ## ANALISIS KELAYAKAN ENERGI, ESTIMASI ANGGARAN, DAN PETA JALAN IMPLEMENTASI
 
@@ -282,7 +252,7 @@ Di dalam setiap sel radius tersebut, sistem menetapkan satu orang warga pemegang
 Salah satu hambatan utama dalam pembangunan pusat data kecerdasan buatan konvensional adalah konsumsi energi listrik yang sangat masif. Namun, karena arsitektur Siskamling Digital mengandalkan komputasi tepi (edge computing) terdistribusi dan model bahasa terkompresi (quantized SLM), beban komputasi berat tidak menumpuk pada satu fasilitas raksasa.
 
 Mengacu pada standar efisiensi energi pusat data global yang dirumuskan oleh ***The Green Grid*** melalui metrik Power Usage Effectiveness (PUE) (*Belady et al., 2008*), perhitungan daya listrik nasional dibagi menjadi beban komputasi murni (IT Load) dan total daya fasilitas termasuk sistem pendingin serta cadangan kelistrikan (dengan asumsi rata-rata PUE nasional sebesar 1,5).
-```
+
 | Tingkatan Infrastruktur | Volume Simpul | Daya per Titik | Total Daya Murni (IT Load) | Total Daya Fasilitas (PUE 1,5) |
 | :--- | ---: | ---: | ---: | ---: |
 | **Tingkat 1: Provinsi** (Regional Data Center Tier-3) | 38 titik | 2.000.000 W (2 MW) | 76,00 MW | 114,00 MW |
@@ -291,7 +261,7 @@ Mengacu pada standar efisiensi energi pusat data global yang dirumuskan oleh ***
 | **Tingkat 4: Desa/Kelurahan** (Guardian Node Mini-PC) | 83.763 titik | 20 W | 1,68 MW | 2,51 MW |
 | **Tingkat 5: Dusun/Radius** (Perangkat Relawan Acak) | 250.000 titik | 5 W (rata-rata) | 1,25 MW | 1,88 MW |
 | **TOTAL KEBUTUHAN NASIONAL** | **341.603 Simpul** | **—** | **115,56 MW (0,116 GW)** | **173,34 MW (0,173 GW)** |
-```
+
 Berdasarkan tabel kalkulasi di atas, total daya puncak yang dibutuhkan untuk menghidupkan seluruh sistem pertahanan siber dari pusat hingga 250.000 titik radius dusun hanya sebesar 173,34 Mega Watt (0,173 GW). Angka ini jauh berada di bawah kapasitas pusat data komersial terpasang di Indonesia maupun proyeksi pertumbuhan pusat data nasional yang melampaui 3 GW pada tahun 2030. Lebih jauh, kebutuhan daya pada Tingkat 4 dan Tingkat 5 sebesar 4,39 MW dapat dipasok secara mandiri di luar jaringan utama (off-grid) melalui integrasi Pembangkit Listrik Tenaga Surya (PLTS) mikro berkapasitas 100 Wp per desa, sejalan dengan program transisi energi pedesaan nasional.
 
 ### 4.2 Estimasi Biaya Investasi Awal (CAPEX) dan Operasional (OPEX)
@@ -300,14 +270,15 @@ Untuk mengukur kelayakan fiskal, pembiayaan proyek ini dipisahkan menjadi belanj
 
 #### A. Rincian Belanja Modal Awal (CAPEX)
 
-Komponen Investasi Infrastruktur	                               Volume	        Estimasi Harga Satuan	  Total Anggaran (Rupiah)
-1. Data Center Provinsi (Konstruksi Tier-3 & Server AI 2 MW)	   38 titik	        Rp300,00 Miliar	          Rp11,40 Triliun
-2. Modular Micro-DC Kab/Kota (Kontainer Server 50 kW + Genset)	   514 titik	    Rp3,50 Miliar	          Rp1,80 Triliun
-3. Edge Server Kecamatan (Kabinet Ruggedized + UPS 8 Jam)	       7.288 titik	    Rp150,00 Juta	          Rp1,09 Triliun
-4. Posko Desa (Mini-PC ARM NPU + PLTS 100 Wp + Modem)	           83.763 titik	    Rp8,00 Juta	              Rp670,10 Miliar
-5. Relawan Dusun (Smartphone RAM 8 GB + Modul Coaching)	           250.000 titik	Rp3,50 Juta	              Rp875,00 Miliar
-6. Riset Core AI, Standar Geo-ANSI & Integrasi Satelit 3T	       1 Ekosistem	    Rp2,00 Triliun	          Rp2,00 Triliun
-TOTAL ESTIMASI INVESTASI AWAL (CAPEX)	                           —	            —	                      Rp17,84 Triliun
+| Komponen Investasi Infrastruktur | Volume | Estimasi Harga Satuan | Total Anggaran (Rupiah) |
+| :--- | ---: | ---: | ---: |
+| **1. Data Center Provinsi** (Konstruksi Tier-3 & Server AI 2 MW) | 38 titik | Rp300,00 Miliar | Rp11,40 Triliun |
+| **2. Modular Micro-DC Kab/Kota** (Kontainer Server 50 kW + Genset) | 514 titik | Rp3,50 Miliar | Rp1,80 Triliun |
+| **3. Edge Server Kecamatan** (Kabinet Ruggedized + UPS 8 Jam) | 7.288 titik | Rp150,00 Juta | Rp1,09 Triliun |
+| **4. Posko Desa** (Mini-PC ARM NPU + PLTS 100 Wp + Modem) | 83.763 titik | Rp8,00 Juta | Rp670,10 Miliar |
+| **5. Relawan Dusun** (Smartphone RAM 8 GB + Modul Coaching) | 250.000 titik | Rp3,50 Juta | Rp875,00 Miliar |
+| **6. Riset Core AI**, Standar Geo-ANSI & Integrasi Satelit 3T | 1 Ekosistem | Rp2,00 Triliun | Rp2,00 Triliun |
+| **TOTAL ESTIMASI INVESTASI AWAL (CAPEX)** | **—** | **—** | **Rp17,84 Triliun** |
 
 #### B. Rincian Belanja Operasional Tahunan (OPEX)
 
@@ -355,12 +326,8 @@ Untuk menghindari pembengkakan anggaran di awal dan memastikan kesiapan teknolog
 • *Belady, C., Rawson, A., Pfleuger, J., & Cader, T. (2008). Green Grid Data Center Power Efficiency Metrics: PUE and DCiE. The Green Grid Technical Committee.*
 
 • *Boardman, A. E., Greenberg, D. H., Vining, A. R., & Weimer, D. L. (2018). Cost-Benefit Analysis: Concepts and Practice (5th ed.). Cambridge University Press.*
-</div>
-<div align="center">
 
 # BAB V
-</div>
-<div align="justify">
 
 ## PENUTUP
 
@@ -419,16 +386,9 @@ Untuk merealisasikan cetak biru Siskamling Digital ini dari tahap konseptual men
 • *Shi, W., Cao, J., Zhang, Q., Li, Y., & Xu, L. (2016). Edge Computing: Vision and Challenges. IEEE Internet of Things Journal, 3(5), 637–646.*
 
 • *Sorensen, T., Moore, J., Fisher, J., Gordon, M., Mireshghallah, N., Rytting, C. M., ... & Choi, Y. (2024). A Roadmap to Pluralistic Alignment. Proceedings of the 41st International Conference on Machine Learning (ICML).*
-</div>
-
-<div align="center">
 
 # KATA PENUTUP
 ## (EPILOG)
-
-</div>
-
-<div align="justify">
 
 Teknologi pada hakikatnya adalah cermin dari peradaban yang menciptakannya. Ketika kecerdasan buatan (*Artificial Intelligence*) dikembangkan semata-mata atas dasar efisiensi mesin dan kalkulasi ekonomi, ia berisiko menjadi entitas yang dingin, kaku, dan terasing dari nilai-nilai kemanusiaan. Namun, ketika teknologi dirajut bersama kearifan lokal, etika sosial, dan semangat gotong royong, ia bertransformasi menjadi perisai peradaban yang menjaga martabat serta keselamatan sesama.
 
@@ -438,16 +398,10 @@ Naskah ini tentu bukanlah titik akhir yang sudah sempurna, melainkan sebuah unda
 
 Akhir kata, semoga secercah pemikiran dari bumi Kalimantan Tengah ini dapat menjadi pemantik semangat bagi lahirnya kemandirian teknologi bangsa—di mana kecerdasan mesin berjalan beriringan dengan kebijaksanaan hati nurani manusia, demi terwujudnya ruang digital Indonesia yang aman, berdaulat, dan damai.
 
-</div>
-
-<div align="right">
-
 **Palangka Raya, Desember 2026**
 
 *Salam Ketahanan Digital Nusantara,*
 
 **Penyusun**
-
-</div>
 
 
