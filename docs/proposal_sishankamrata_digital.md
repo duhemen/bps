@@ -13,9 +13,11 @@ Lebih jauh, proposal ini juga menyajikan kajian kelayakan teknis dan ekonomi sec
 Naskah ini disusun sebagai sumbangsih pemikiran strategis bagi para pemangku kebijakan, akademisi, praktisi keamanan siber, dan seluruh elemen masyarakat yang peduli terhadap kedaulatan serta perdamaian ruang digital Indonesia. Semoga gagasan dalam proposal ini dapat menjadi pijakan awal dalam mewujudkan imunitas kolektif digital bangsa yang tangguh, berdaulat, dan berakar pada jati diri Nusantara.
 
 
-Palangkaraya,   Desember 2026
+**Palangka Raya, Desember 2026**
 
-Penyusun
+*Salam Ketahanan Digital Nusantara,*
+
+**Penyusun**
 
 
 # BAB I
