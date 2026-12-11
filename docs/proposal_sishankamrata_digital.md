@@ -61,7 +61,7 @@ Penyusunan proposal konsep strategis ini bertujuan untuk:
 
 3. Membangun desain topologi Infrastruktur Kepulauan Otonom (Autonomous Archipelago Mesh) yang memusatkan perangkat keras fisik pada 7.840 titik strategis (Provinsi, Kabupaten/Kota, dan Kecamatan) serta memberdayakan tingkat desa dan dusun berbasis perangkat lunak melalui pemetaan radius dan stratified random sampling relawan warga.
 
-4. Menyediakan kalkulasi teknis efisiensi energi listrik (di bawah 0,018 GW) dan estimasi pembiayaan yang ramping (CAPEX Rp2,36–Rp3,00 Triliun serta OPEX berkelanjutan) sebagai dasar pengambilan keputusan strategis bagi pemangku kebijakan negara.
+4. Menyediakan kalkulasi teknis efisiensi energi listrik (di bawah 0,018 GW) dan estimasi pembiayaan yang ramping (CAPEX Rp2,38–Rp3,00 Triliun serta OPEX berkelanjutan) sebagai dasar pengambilan keputusan strategis bagi pemangku kebijakan negara.
 
 ### 1.4 Manfaat yang Diharapkan
 
@@ -227,7 +227,7 @@ Guna menghindari pembengkakan belanja modal (CAPEX) dan beban pemeliharaan fisik
 
 Penggantian gedung pusat data raksasa menjadi simpul komputasi mini di tingkat Provinsi dan Kabupaten/Kota dimungkinkan oleh hadirnya prosesor berarsitektur memori terpadu (unified memory) generasi terbaru yang mampu memuat model bahasa ratusan miliar parameter secara lokal dengan daya listrik ratusan Watt saja. Berikut adalah komparasi objektif tiga platform perangkat keras utama yang dievaluasi sebagai tulang punggung Tingkat 1 dan Tingkat 2:
 
-| Platform Perangkat Keras | Platform Perangkat Keras | Kapasitas Unified Memory & Bandwidth | Kapasitas Model AI Lokal | Daya Puncak & Estimasi Harga | Evaluasi Kesesuaian Siskamling Digital |
+| Platform Perangkat Keras | Arsitektur & Chipset | Kapasitas Unified Memory & Bandwidth | Kapasitas Model AI Lokal | Daya Puncak & Estimasi Harga | Evaluasi Kesesuaian Siskamling Digital |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Lenovo ThinkStation PGX (Acuan Standar CUDA) | NVIDIA GB10 Grace Blackwell (ARM64 + Tensor Core FP4) | 128 GB LPDDR5x (273 GB/s), mendukung interconnect 200 Gb/s | Hingga 200B parameter (405B jika 2 unit digabung)| ~240 W / unit (± Rp65 – Rp90 Juta) | Ideal untuk Tingkat 1 (Provinsi) yang membutuhkan ekosistem CUDA matang untuk pelatihan ulang (retraining) model adat daerah. |
 | Apple Mac Studio (M3 Ultra / M4 Max) | Apple Silicon ARM64 dengan akselerator matriks terintegras | 128 GB (546 GB/s) hingga 512 GB (800+ GB/s) | 120B hingga 405B+ parameter secara tunggal | ~140–270 W / unit (± Rp65 – Rp180 Juta) | Memory bandwidth tertinggi (2–3× lebih cepat), unggul untuk Dewan Hakim Multi-Agen berkecepatan tinggi di Provinsi besar. |
@@ -299,7 +299,7 @@ Mengacu pada standar efisiensi energi pusat data global yang dirumuskan oleh The
 | Tingkat 3: Kecamatan (Mini-PC Edge NPU) | 7.288 titik | 50 W | 364,40 kW | 473,72 kW |
 | Tingkat 4: Desa/Kelurahan (Gateway Eksisting) | 83.763 titik (Software) |	10 W (Beban tambahan) |	837,63 kW | 1.088,92 kW |
 | Tingkat 5: Dusun/Radius (Ponsel Warga BYOD) | 250.000 titik (Software) |	0 W (Beban jaringan) | 0,00 kW | 0,00 kW |
-| TOTAL KEBUTUHAN NASIONAL | 7.840 Titik Fisik (341.603 Simpul Aktif) |	— |	1,29 MW (0,0013 GW)	1,68 MW (0,0017 GW) |
+| TOTAL KEBUTUHAN NASIONAL | 7.840 Titik Fisik (341.603 Simpul Aktif) |	— |	1,29 MW (0,0013 GW) |	1,68 MW (0,0017 GW) |
 
 Catatan Margin Ekspansi: Apabila diperhitungkan kapasitas cadangan untuk ekspansi klaster GPU/NPU tambahan hingga 10 kali lipat di seluruh provinsi dan kabupaten/kota pada masa mendatang, total kebutuhan daya puncak nasional tetap berada jauh di bawah 18 MW (0,018 GW)—menghemat lebih dari 90% energi listrik dibandingkan arsitektur pusat data konvensional (173,34 MW / 0,173 GW). Di tingkat desa, kebutuhan daya tambahan sebesar ~1,09 MW dapat ditopang secara mandiri (off-grid) melalui integrasi Pembangkit Listrik Tenaga Surya (PLTS) mikro yang sudah tersedia pada menara telekomunikasi atau kantor desa.
 
