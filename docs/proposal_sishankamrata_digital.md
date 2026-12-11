@@ -227,28 +227,23 @@ Guna menghindari pembengkakan belanja modal (CAPEX) dan beban pemeliharaan fisik
 
 Penggantian gedung pusat data raksasa menjadi simpul komputasi mini di tingkat Provinsi dan Kabupaten/Kota dimungkinkan oleh hadirnya prosesor berarsitektur memori terpadu (unified memory) generasi terbaru yang mampu memuat model bahasa ratusan miliar parameter secara lokal dengan daya listrik ratusan Watt saja. Berikut adalah komparasi objektif tiga platform perangkat keras utama yang dievaluasi sebagai tulang punggung Tingkat 1 dan Tingkat 2:
 
-```
 | Platform Perangkat Keras | Platform Perangkat Keras | Kapasitas Unified Memory & Bandwidth | Kapasitas Model AI Lokal | Daya Puncak & Estimasi Harga | Evaluasi Kesesuaian Siskamling Digital |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Lenovo ThinkStation PGX (Acuan Standar CUDA) | NVIDIA GB10 Grace Blackwell (ARM64 + Tensor Core FP4) | 128 GB LPDDR5x (273 GB/s), mendukung interconnect 200 Gb/s | Hingga 200B parameter (405B jika 2 unit digabung)| ~240 W / unit (± Rp65 – Rp90 Juta) | Ideal untuk Tingkat 1 (Provinsi) yang membutuhkan ekosistem CUDA matang untuk pelatihan ulang (retraining) model adat daerah. |
 | Apple Mac Studio (M3 Ultra / M4 Max) | Apple Silicon ARM64 dengan akselerator matriks terintegras | 128 GB (546 GB/s) hingga 512 GB (800+ GB/s) | 120B hingga 405B+ parameter secara tunggal | ~140–270 W / unit (± Rp65 – Rp180 Juta) | Memory bandwidth tertinggi (2–3× lebih cepat), unggul untuk Dewan Hakim Multi-Agen berkecepatan tinggi di Provinsi besar. |
 | Mini-PC AMD Ryzen AI Max+ 395 (Strix Halo / Zyrex Apex / GMKtec) | AMD Zen 5 (x86-64) + Radeon 8060S + NPU XDNA 2 | 64 GB – 128 GB LPDDR5X-8000 (~256 GB/s) | 70B – 120B+ parameter (dengan kuantisasi Q4/IQ2) | ~120–140 W / unit (± Rp35 – Rp65 Juta) | Paling ekonomis dan kompatibel (x86-64); pilihan utama untuk 514 Kabupaten/Kota tanpa perlu kompilasi ulang paket Linux. |
 
-```
-
 
 ### 3.3 Kuantisasi Berjenjang (Tiered Sub-4-Bit Quantization) dan Peran Satelit LEO
 
 Pada rancangan konvensional, penerapan kuantisasi 4-bit (INT4) secara seragam menimbulkan dua masalah: di tingkat pusat analisis nuansa bahasa daerah mengalami penurunan akurasi, sedangkan di ponsel masyarakat kelas menengah ke bawah (RAM 4–6 GB) model berukuran 7B–8B parameter masih terlalu berat dijalankan. Untuk mencapai efisiensi memori dan komputasi di atas 50% hingga 80%, arsitektur ini menerapkan Kuantisasi Berjenjang (Tiered Quantization) yang dipadukan dengan kompresi KV Cache dan arsitektur Sparse Mixture-of-Experts (MoE):
 
-```
 | Tingkatan Simpul | Skema Kuantisasi & Kompresi |Rasio Penghematan Memori (vs FP16) | Ukuran Model & Konsumsi RAM | Fungsi Operasional di Lapangan |
 | :--- | :--- | :--- | :--- | :--- |
 | Tingkat 1: Provinsi (38 Titik) | FP8 / Q8_0 (8-bit) + Speculative Decoding | Hemat 50% dengan akurasi nyaris identik model asli (99,8%) | Model MoE 120B – 405B parameter (Memakan ~130–260 GB RAM) | Pelatihan ulang (federated aggregation), audit hukum adat lintas daerah, dan sintesis kebijakan strategis. |
 | Tingkat 2: Kab/Kota (514 Titik) | Q4_K_M (Mixed-Precision) + KV Cache 4-bit (KIVI) | Hemat 72% – 78% dibandingkan FP16 | Model 70B – 120B parameter (Memakan ~42–68 GB RAM) | Menjalankan Dewan Hakim Multi-Agen, Vector Database kamus bahasa daerah, dan verifikasi hoaks lintas kecamatan. |
 | Tingkat 3: Kecamatan (7.288 Titik) | IQ3_XXS / Q4_K_S + Layer Pruning 20% | Hemat 80% – 85% dibandingkan FP16 | Model SLM 14B – 32B parameter (Memakan ~10–18 GB RAM) | Penyaringan trafik lokal (local traffic filtering), routing sinyal antar-desa, dan gerbang cadangan otonom. |
 | Tingkat 4 & 5: Desa & Ponsel Warga (BYOD) | BitNet b1.58 (Ternary -1, 0, +1) / IQ2_XXS | Hemat 88% – 92% dibandingkan FP16 (>65% lebih ringan dari INT4) | Model Mikro 1,5B – 3B parameter (Hanya memakan 400 – 850 MB RAM) | Deteksi phishing, tautan berbahaya, dan pencocokan pola hoaks secara instan di ponsel warga (RAM 4–6 GB) tanpa internet. |
-```
 
 #### Batasan Ilmiah Kuantisasi pada Satelit Orbit Rendah (LEO / SATRIA-1)
 
@@ -297,7 +292,6 @@ Salah satu hambatan utama dalam pembangunan infrastruktur kecerdasan buatan skal
 
 Mengacu pada standar efisiensi energi pusat data global yang dirumuskan oleh The Green Grid melalui metrik Power Usage Effectiveness (PUE) (Belady et al., 2008), perhitungan daya listrik dibagi menjadi beban komputasi murni (IT Load) dan total daya fasilitas termasuk pendingin ruangan serta UPS (dengan asumsi rata-rata PUE sebesar 1,3 untuk simpul Mini-PC AI yang jauh lebih dingin dibandingkan server rack konvensional):
 
-```
 | Tingkatan Infrastruktur |	Volume Simpul Fisik | Daya Puncak per Titik (IT Load) |	Total Daya Murni (IT Load) | Total Daya Fasilitas (PUE 1,3) |
 | :--- | ---: | ---: | ---: | ---: |
 | Tingkat 1: Provinsi (Klaster Mini-AI) | 38 titik | 400 W | 15,20 kW | 19,76 kW |
@@ -306,7 +300,6 @@ Mengacu pada standar efisiensi energi pusat data global yang dirumuskan oleh The
 | Tingkat 4: Desa/Kelurahan (Gateway Eksisting) | 83.763 titik (Software) |	10 W (Beban tambahan) |	837,63 kW | 1.088,92 kW |
 | Tingkat 5: Dusun/Radius (Ponsel Warga BYOD) | 250.000 titik (Software) |	0 W (Beban jaringan) | 0,00 kW | 0,00 kW |
 | TOTAL KEBUTUHAN NASIONAL | 7.840 Titik Fisik (341.603 Simpul Aktif) |	— |	1,29 MW (0,0013 GW)	1,68 MW (0,0017 GW) |
-```
 
 Catatan Margin Ekspansi: Apabila diperhitungkan kapasitas cadangan untuk ekspansi klaster GPU/NPU tambahan hingga 10 kali lipat di seluruh provinsi dan kabupaten/kota pada masa mendatang, total kebutuhan daya puncak nasional tetap berada jauh di bawah 18 MW (0,018 GW)—menghemat lebih dari 90% energi listrik dibandingkan arsitektur pusat data konvensional (173,34 MW / 0,173 GW). Di tingkat desa, kebutuhan daya tambahan sebesar ~1,09 MW dapat ditopang secara mandiri (off-grid) melalui integrasi Pembangkit Listrik Tenaga Surya (PLTS) mikro yang sudah tersedia pada menara telekomunikasi atau kantor desa.
 
@@ -316,7 +309,6 @@ Untuk menjawab keterbatasan kapasitas fiskal negara (fiscal constraint), struktu
 
 Rincian Belanja Modal Awal (CAPEX Revisi)
 
-```
 | Komponen Investasi Infrastruktur | Volume | Estimasi Harga Satuan | Total Anggaran (Rupiah) |
 | :--- | ---: | ---: | ---: |
 | 1. Simpul Provinsi (Klaster Mini-AI 256–512 GB + Co-location Ruang Server) | 38 titik | Rp250,00 Juta | Rp9,50 Miliar |
@@ -327,7 +319,6 @@ Rincian Belanja Modal Awal (CAPEX Revisi)
 | 6. Cadangan Unit Pengganti (Hardware Spares Pool 15% Tingkat 1–3) | 1.176 unit | — | Rp20,52 Miliar |
 | 7. Riset Inti Sovereign Edge AI, Kuantisasi BitNet, Kriptografi & Satelit 3T | 1 Ekosistem |	Rp1,50 – Rp2,12 Triliun | Rp1,50 – Rp2,12 Triliun |
 | TOTAL ESTIMASI INVESTASI AWAL (CAPEX) | 341.603 Simpul | — | Rp2,38 – Rp3,00 Triliun |
-```
 
 
 Grafik Perbandingan Efisiensi Anggaran CAPEX (Arsitektur Konvensional vs Revisi Edge AI)
