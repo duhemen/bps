@@ -1,42 +1,43 @@
 # KATA PENGANTAR
 
-Puji syukur ke hadirat Tuhan Yang Maha Esa atas rahmat dan karunia-Nya, sehingga naskah konsep strategis berjudul "Arsitektur Siskamling Digital: Doktrin Pertahanan Siber Semesta Berbasis Kecerdasan Buatan Adaptif dan Infrastruktur Kepulauan Terdesentralisasi" ini dapat disusun dengan baik.
+Puji syukur ke hadirat Tuhan Yang Maha Esa atas rahmat dan karunia-Nya, sehingga naskah konsep strategis berjudul "Arsitektur Siskamling Digital: Doktrin Pertahanan Siber Semesta Berbasis Kecerdasan Buatan Adaptif dan Infrastruktur Kepulauan Terdesentralisasi" ini dapat disusun dan disempurnakan dengan baik.
 
 Perkembangan ruang digital Indonesia saat ini membawa dua sisi mata uang yang kontras. Di satu sisi, konektivitas digital mempercepat pertumbuhan ekonomi dan membuka akses informasi hingga ke pelosok desa. Di sisi lain, ruang siber kita menghadapi ancaman serius yang tidak lagi sekadar bersifat teknis—seperti pencurian data dan serangan malware—melainkan telah bertransformasi menjadi ancaman sosial yang mengancam kohesi bangsa, seperti penyebaran hoaks lintas wilayah yang memicu konflik horizontal dan kerusuhan fisik di tengah masyarakat.
 
 Sistem pertahanan siber konvensional yang bersifat statis dan terpusat terbukti tidak lagi memadai untuk menjawab kompleksitas geografis dan sosiologis Indonesia sebagai negara kepulauan (archipelago) dengan 38 provinsi, ribuan pulau, serta ratusan budaya dan bahasa daerah. Pertahanan digital di Indonesia tidak dapat diserahkan sepenuhnya pada algoritma standar global yang buta terhadap kearifan lokal, namun juga tidak boleh rentan terhadap bias dan benturan kepentingan manusia semata.
 
-Berangkat dari pemikiran tersebut, proposal ini merumuskan sebuah cetak biru (blueprint) ketahanan digital nasional yang menghidupkan kembali nilai luhur Sistem Pertahanan dan Keamanan Rakyat Semesta (Sishankamrata) dan tradisi Siskamling ke dalam wujud teknologi modern. Konsep ini memadukan Bot Polisi Siber berbasis AI yang terus belajar (continual learning), tata kelola Trias Politika Algoritma, standar teknis ANSI berbasis lokasi (geo-fenced standards), hingga penyebaran infrastruktur Edge Data Center kepulauan yang menjangkau tingkat dusun melalui pemberdayaan warga secara acak (random sampling).
+Berangkat dari pemikiran tersebut, proposal ini merumuskan sebuah cetak biru (blueprint) ketahanan digital nasional yang menghidupkan kembali nilai luhur Sistem Pertahanan dan Keamanan Rakyat Semesta (Sishankamrata) dan tradisi Siskamling ke dalam wujud teknologi modern. Konsep ini memadukan Bot Polisi Siber berbasis AI yang terus belajar (continual learning), tata kelola Trias Politika Algoritma, standar teknis ANSI berbasis lokasi (Geo-Fenced ANSI), serta pemanfaatan komputasi tepi berdensitas tinggi (Mini-PC AI) yang dipadukan dengan teknik kuantisasi model mutakhir (hingga 1,58-bit/ternary) agar mampu menjangkau tingkat dusun melalui pemberdayaan perangkat warga secara acak (random sampling dan Bring Your Own Device).
 
-Lebih jauh, proposal ini juga menyajikan kajian kelayakan teknis dan ekonomi secara terukur—termasuk kebutuhan daya listrik nasional yang sangat efisien (0,173 GW) serta simulasi anggaran investasi yang jauh lebih ringan dibandingkan potensi kerugian sosial-ekonomi akibat kerentanan siber.
+Lebih jauh, proposal ini juga menyajikan kajian kelayakan teknis dan ekonomi yang telah dioptimalkan secara terukur—termasuk kebutuhan daya listrik nasional yang sangat efisien (di bawah 0,018 GW atau < 18 MW) serta simulasi anggaran investasi awal yang jauh lebih ramping (Rp2,38 Triliun hingga Rp3,00 Triliun) dibandingkan potensi kerugian sosial-ekonomi akibat kerentanan siber dan instabilitas sosial.
 
 Naskah ini disusun sebagai sumbangsih pemikiran strategis bagi para pemangku kebijakan, akademisi, praktisi keamanan siber, dan seluruh elemen masyarakat yang peduli terhadap kedaulatan serta perdamaian ruang digital Indonesia. Semoga gagasan dalam proposal ini dapat menjadi pijakan awal dalam mewujudkan imunitas kolektif digital bangsa yang tangguh, berdaulat, dan berakar pada jati diri Nusantara.
 
-
 **Palangka Raya, Desember 2026**
-
-*Salam Ketahanan Digital Nusantara,*
 
 **Penyusun**
 
+---
 
 # BAB I
 
+
 ## PENDAHULUAN
 
+
 ### 1.1 Latar Belakang
+
 Transformasi digital di Indonesia telah menghubungkan ratusan juta penduduk di 38 provinsi, 514 kabupaten/kota, hingga lebih dari 83.763 desa dan kelurahan. Namun, pesatnya penetrasi teknologi ini belum diimbangi dengan arsitektur pertahanan dan ketahanan digital yang merata. Ruang siber Indonesia saat ini menghadapi ancaman ganda: serangan siber teknis (seperti malware, ransomware, dan phishing) serta ancaman rekayasa sosial berbasis informasi palsu (hoaks) yang memiliki daya rusak langsung di dunia nyata.
 
 Tragedi kerusuhan sosial yang terjadi di sejumlah wilayah Papua pada awal Desember 2026—yang dipicu oleh penyebaran hoaks masif mengenai peristiwa di Kendari dan menelan puluhan korban jiwa serta ribuan pengungsi—menjadi bukti nyata betapa rapuhnya ruang informasi kita. Kecepatan penyebaran provokasi digital melampaui kecepatan verifikasi fakta dan respons aparat di lapangan.
 Kelemahan mendasar sistem keamanan siber yang ada saat ini terletak pada tiga aspek utama:
 
-1. Sentralisasi Infrastruktur dan Logika. Sebagian besar pusat data (data center) dan sistem pemrosesan kecerdasan buatan (AI) masih terpusat di kota-kota besar atau di luar negeri. Akibatnya, proses deteksi ancaman di wilayah pelosok mengalami keterlambatan (latency) dan tidak memahami konteks bahasa, adat istiadat, maupun sensitivitas budaya lokal.
+1. Sentralisasi Infrastruktur dan Logika. Sebagian besar pusat data (data center) konvensional dan sistem pemrosesan kecerdasan buatan (AI) masih terpusat di kota-kota besar atau di luar negeri dengan konsumsi energi raksasa. Akibatnya, proses deteksi ancaman di wilayah pelosok mengalami keterlambatan (latency), bergantung pada stabilitas kabel bawah laut, dan tidak memahami konteks bahasa, adat istiadat, maupun sensitivitas budaya lokal.
 
 2. Sifat Pertahanan yang Statis. Sistem antivirus dan filter konten konvensional hanya bekerja berdasarkan daftar ancaman lama (signature-based), sehingga gagal mengantisipasi serangan baru (zero-day) dan manipulasi psikologis yang terus berevolusi.
 
-3. Kesenjangan Perangkat dan Literasi Masyarakat. Mayoritas warga di daerah menggunakan perangkat telepon pintar (smartphone) berspesifikasi menengah ke bawah (RAM 4–6 GB) yang tidak mampu menjalankan perangkat lunak keamanan canggih secara mandiri, sementara pelibatan masyarakat dalam pertahanan siber belum terstruktur secara sistematis.
+3. Kesenjangan Perangkat dan Beban Pemeliharaan Fisik. Mayoritas warga di daerah menggunakan perangkat telepon pintar (smartphone) berspesifikasi menengah ke bawah (RAM 4–6 GB) yang tidak mampu menjalankan perangkat lunak keamanan konvensional berukuran besar secara mandiri. Di sisi lain, penyebaran ratusan ribu perangkat keras baru hingga ke pelosok dusun berisiko menimbulkan beban biaya operasional dan pemeliharaan (maintenance) yang tidak berkelanjutan.
 
-Untuk menjawab tantangan tersebut, Indonesia membutuhkan paradigma baru yang menggabungkan kecerdasan buatan adaptif dengan jati diri pertahanan bangsa, yaitu doktrin Sistem Pertahanan dan Keamanan Rakyat Semesta (Sishankamrata) dan tradisi Siskamling. Melalui konsep Siskamling Digital, sistem pertahanan siber dirancang seperti makhluk hidup yang terus belajar (continual learning), dibatasi oleh tata kelola etika yang ketat (Trias Politika algoritma), mematuhi standar teknis berbasis lokasi (Geo-Fenced ANSI), serta ditopang oleh infrastruktur Edge Data Center kepulauan yang menjangkau tingkat dusun melalui pemberdayaan warga secara acak (random sampling).
+Untuk menjawab tantangan tersebut, Indonesia membutuhkan paradigma baru yang menggabungkan kecerdasan buatan adaptif dengan jati diri pertahanan bangsa, yaitu doktrin Sistem Pertahanan dan Keamanan Rakyat Semesta (Sishankamrata) dan tradisi Siskamling. Melalui konsep Siskamling Digital, sistem pertahanan siber dirancang seperti makhluk hidup yang terus belajar (continual learning), dibatasi oleh tata kelola etika yang ketat (Trias Politika Algoritma), mematuhi standar teknis berbasis lokasi (Geo-Fenced ANSI), serta ditopang oleh klaster komputasi tepi berdensitas tinggi (Mini-PC AI) hingga tingkat kecamatan yang bersinergi dengan perangkat warga eksisting (Bring Your Own Device) melalui teknik kuantisasi model ekstrem.
 
 ### 1.2 Rumusan Masalah
 
@@ -46,9 +47,9 @@ Berdasarkan latar belakang di atas, proposal ini merumuskan empat permasalahan u
 
 2. Bagaimana mengintegrasikan lapisan nilai humaniora—mulai dari kearifan lokal, hukum adat, regulasi nasional, hingga hukum global—ke dalam standar teknis otomatis berbasis lokasi (Geo-Fenced ANSI)?
 
-3. Bagaimana merancang struktur infrastruktur server dan jaringan Edge Data Center yang sesuai dengan kondisi geografis Indonesia sebagai negara kepulauan (archipelago), sekaligus tetap kompatibel dengan keterbatasan spesifikasi perangkat masyarakat umum?
+3. Bagaimana merancang topologi Infrastruktur Kepulauan Otonom (Autonomous Archipelago Mesh) berbasis komputasi tepi berdensitas tinggi (Mini-PC AI) hingga tingkat kecamatan, serta skema kuantisasi model berjenjang (hingga 1,58-bit/ternary) yang ringan dijalankan pada perangkat ponsel masyarakat?
 
-4. Bagaimana skema intervensi kebijakan pemerintah, kebutuhan daya listrik nasional, serta kelayakan anggaran investasi agar konsep ketahanan digital semesta ini dapat diwujudkan secara nyata?
+4. Bagaimana skema intervensi kebijakan pemerintah, efisiensi konsumsi daya listrik nasional, serta rasionalisasi anggaran investasi (CAPEX) dan operasional (OPEX) agar konsep ketahanan digital semesta ini dapat diwujudkan secara berkelanjutan?
 
 ### 1.3 Tujuan Penyusunan Proposal
 
@@ -58,21 +59,24 @@ Penyusunan proposal konsep strategis ini bertujuan untuk:
 
 2. Merumuskan kerangka Standar Teknis Berbasis Lokasi (Geo-Fenced ANSI) yang menjamin kedaulatan budaya dan hukum setempat di setiap koordinat wilayah NKRI.
 
-3. Membangun desain topologi Infrastruktur Kepulauan Otonom (Autonomous Archipelago Mesh) dari tingkat pusat hingga ke tingkat dusun melalui metode pemetaan radius dan random sampling relawan warga.
+3. Membangun desain topologi Infrastruktur Kepulauan Otonom (Autonomous Archipelago Mesh) yang memusatkan perangkat keras fisik pada 7.840 titik strategis (Provinsi, Kabupaten/Kota, dan Kecamatan) serta memberdayakan tingkat desa dan dusun berbasis perangkat lunak melalui pemetaan radius dan stratified random sampling relawan warga.
 
-4. Menyediakan kalkulasi teknis kebutuhan energi listrik (dalam satuan Watt/GW) dan estimasi pembiayaan (CAPEX dan OPEX dalam Rupiah) sebagai dasar pengambilan keputusan strategis bagi pemangku kebijakan negara.
+4. Menyediakan kalkulasi teknis efisiensi energi listrik (di bawah 0,018 GW) dan estimasi pembiayaan yang ramping (CAPEX Rp2,36–Rp3,00 Triliun serta OPEX berkelanjutan) sebagai dasar pengambilan keputusan strategis bagi pemangku kebijakan negara.
 
 ### 1.4 Manfaat yang Diharapkan
 
 Implementasi gagasan dalam proposal ini diharapkan memberikan manfaat strategis jangka panjang, meliputi:
 
-• Terwujudnya Ketahanan Digital Nasional (National Cyber Resilience). Ruang siber Indonesia memiliki kemampuan deteksi dini, penyerapan guncangan, dan pemulihan mandiri tanpa bergantung sepenuhnya pada infrastruktur asing.
+• Terwujudnya Ketahanan Digital Nasional (National Cyber Resilience). Ruang siber Indonesia memiliki kemampuan deteksi dini, penyerapan guncangan, dan pemulihan mandiri tanpa bergantung sepenuhnya pada infrastruktur pusat data raksasa maupun penyedia cloud asing.
 
-• Pencegahan Dini Konflik Sosial Berbasis Hoaks. Isu provokatif lintas wilayah dapat diverifikasi dalam hitungan milidetik antar-server daerah sebelum memicu eskalasi massa di dunia nyata.
+• Pencegahan Dini Konflik Sosial Berbasis Hoaks. Isu provokatif lintas wilayah dapat diverifikasi dalam hitungan milidetik antar-simpul daerah sebelum memicu eskalasi massa di dunia nyata.
 
-• Pemerataan Perlindungan Digital (Digital Inclusion). Warga di pelosok desa dengan perangkat berspesifikasi sederhana tetap mendapatkan perlindungan keamanan siber tingkat tinggi melalui dukungan simpul penjaga (guardian node) di radius tempat tinggalnya.
+• Pemerataan Perlindungan Digital dan Efisiensi Fiskal (Inclusive & Sustainable Security). Warga di pelosok desa dengan perangkat berspesifikasi sederhana tetap mendapatkan perlindungan keamanan siber tingkat tinggi melalui model AI terkompresi dan dukungan simpul penjaga di radius tempat tinggalnya, tanpa membebani keuangan negara dengan pengadaan dan perawatan ratusan ribu perangkat keras baru.
+
+---
 
 # BAB II
+
 
 ## LANDASAN KONSEP DAN ARSITEKTUR OTAK BOT POLISI SIBER
 
@@ -139,6 +143,18 @@ Konsep ini diwujudkan secara teknis melalui Standar Dinamis Berbasis Lokasi (Geo
 
 Melalui integrasi keempat lapisan tersebut, bot polisi siber beroperasi dengan prinsip Lex Superior Derogat Legi Inferiori untuk ancaman fatal lintas batas, namun tetap menjunjung prinsip Subsidiaritas dalam menghormati norma sosial masyarakat di lokasi tempat perangkat berada.
 
+### 2.5 Kesiapan Eksekusi dan Pembatasan Kompleksitas Komputasi
+
+Meskipun kerangka Continual Learning, Trias Politika Algoritma, dan Geo-Fenced ANSI memberikan ketahanan kognitif dan etis yang tinggi, implementasi model kecerdasan buatan berskala besar di lapangan menghadapi batasan fisik berupa kapasitas memori (memory wall), konsumsi daya listrik, dan keterbatasan anggaran negara (fiscal constraint). Menjalankan model bahasa raksasa dengan presisi penuh (FP16/FP32) pada seluruh simpul jaringan tidak hanya memicu pembengkakan belanja infrastruktur pusat data, tetapi juga mustahil dijalankan pada perangkat seluler masyarakat umum.
+
+Oleh karena itu, jembatan antara arsitektur otak kognitif pada Bab II dengan topologi infrastruktur kepulauan pada Bab III bertumpu pada prinsip Komputasi Hemat Sumber Daya (Frugal & Hardware-Aware Edge AI). Prinsip ini diwujudkan melalui tiga pendekatan ilmiah terpadu:
+
+1. Desentralisasi Komputasi Berdensitas Tinggi (High-Density Edge Nodes). Pemrosesan model bahasa utama berkapasitas besar (100 miliar hingga 400+ miliar parameter) dialihkan dari gedung pusat data terpusat menuju klaster komputasi mini berarsitektur memori terpadu (unified memory) di tingkat provinsi dan kabupaten/kota.
+
+2. Kompresi Model Berjenjang (Tiered Sub-4-Bit Quantization). Alih-alih menerapkan tingkat presisi yang seragam, ukuran model disesuaikan secara matematis dengan peran setiap tingkatan simpul—mulai dari presisi tinggi (FP8/Q8) untuk analisis hukum adat di tingkat provinsi, hingga kuantisasi terner ekstrem (1,58-bit / BitNet) dan kompresi KV Cache untuk perangkat seluler warga di tingkat dusun.
+
+3. Pemisahan Jalur Pemrosesan dan Transmisi (Compute-Transport Decoupling). Pemrosesan inferensi AI ditempatkan sepenuhnya pada simpul darat yang mudah dirawat, sementara jaringan satelit orbit rendah (Low Earth Orbit / LEO) difungsikan secara ketat sebagai saluran transmisi metadata ringan (dumb-pipe relay) guna menghindari kerentanan galat bit akibat radiasi kosmik (Single Event Upsets) pada perangkat keras antariksa.
+
 **Daftar Pustaka Parsial (Rujukan Bab II):**
 
 • *Bai, Y., Kadavath, S., Kundu, S., et al. (2022). Constitutional AI: Harmlessness from AI Feedback. arXiv preprint arXiv:2212.08073.*
@@ -157,15 +173,23 @@ Melalui integrasi keempat lapisan tersebut, bot polisi siber beroperasi dengan p
 
 • *Sorensen, T., Moore, J., Fisher, J., et al. (2024). A Roadmap to Pluralistic Alignment. Proceedings of the 41st International Conference on Machine Learning (ICML).*
 
+• *Ma, S., Wang, H., Ma, L., Wang, L., Wang, W., Huang, S., ... & Wei, F. (2024). The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits. arXiv preprint arXiv:2402.17764.*
+
+• *Liu, Z., Yuan, J., Jin, H., Zhong, S., Xu, Z., Braverman, V., ... & Hu, X. (2024). KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache. Proceedings of the 41st International Conference on Machine Learning (ICML).*
+
+---
+
 # BAB III
 
-## ARSITEKTUR INFRASTRUKTUR KEPULAUAN DAN STRATEGI SISKAMLING DIGITAL BERBASIS RADIUS
+
+## ARSITEKTUR INFRASTRUKTUR KEPULAUAN, KOMPUTASI TEPI, DAN KUANTISASI BERJENJANG
+
 
 ### 3.1 Topologi Kepulauan Otonom (Autonomous Archipelago Mesh)
 
-Karakteristik geografis Indonesia sebagai negara kepulauan (archipelago) yang mencakup 38 provinsi, 514 kabupaten/kota, 7.288 kecamatan, dan lebih dari 83.763 desa/kelurahan menuntut desain infrastruktur pusat data yang terdesentralisasi. Pendekatan komputasi awan terpusat (centralized cloud) memiliki kelemahan fundamental berupa tingginya latensi komunikasi antar-pulau, ketergantungan pada jalur kabel serat optik bawah laut yang rentan putus akibat aktivitas seismik maupun jangkar kapal, serta ketidaksesuaian dengan prinsip kedaulatan data (data sovereignty).
+Karakteristik geografis Indonesia sebagai negara kepulauan (archipelago) yang mencakup 38 provinsi, 514 kabupaten/kota, 7.288 kecamatan, dan lebih dari 83.763 desa/kelurahan menuntut desain infrastruktur komputasi yang terdesentralisasi. Pendekatan komputasi awan terpusat (centralized cloud) memiliki kelemahan fundamental berupa tingginya latensi komunikasi antar-pulau, ketergantungan pada jalur kabel serat optik bawah laut yang rentan putus akibat aktivitas seismik maupun jangkar kapal, serta biaya pembangunan gedung pusat data konvensional yang sangat membebani anggaran negara.
 
-Untuk mengatasi kendala tersebut, sistem ini mengadopsi paradigma Edge Computing dan Fog Computing (Shi et al., 2016; Bonomi et al., 2012) yang dimodifikasi ke dalam arsitektur Topologi Kepulauan Otonom (Autonomous Archipelago Mesh). Dalam topologi ini, pemrosesan data dan penyimpanan standar kepatuhan Geo-Fenced ANSI didistribusikan ke dalam 7 Zona Regional Kepulauan yang saling terhubung secara horizontal (peer-to-peer), meliputi:
+Untuk mengatasi kendala tersebut, sistem ini mengadopsi paradigma Edge Computing dan Fog Computing (Shi et al., 2016; Bonomi et al., 2012) yang dimodifikasi menjadi arsitektur Topologi Kepulauan Otonom (Autonomous Archipelago Mesh). Dalam topologi ini, pemrosesan kecerdasan buatan dan pangkalan data standar kepatuhan Geo-Fenced ANSI didistribusikan ke dalam 7 Zona Regional Kepulauan yang saling terhubung secara horizontal (peer-to-peer), meliputi:
 
 1. Zona Sumatera (10 Provinsi, pusat koordinasi di Medan dan Palembang).
 
@@ -180,148 +204,183 @@ Untuk mengatasi kendala tersebut, sistem ini mengadopsi paradigma Edge Computing
 6. Zona Maluku (2 Provinsi, pusat koordinasi di Ambon dan Ternate).
 
 7. Zona Papua (6 Provinsi, pusat koordinasi di Jayapura dan Sorong).
-Setiap zona regional dilengkapi dengan mekanisme Degradasi Anggun (Graceful Degradation) dan otonomi lokal (island-mode operation).
 
-Apabila terjadi pemutusan kabel optik antar-pulau akibat bencana alam, simpul tingkat provinsi di pulau terdampak secara otomatis mengambil alih peran sebagai pusat komando sementara (local sovereign core), sehingga layanan deteksi ancaman siber dan verifikasi hoaks di tingkat kabupaten, kecamatan, hingga desa tetap berjalan tanpa kelumpuhan sistem.
+Setiap zona regional dilengkapi dengan mekanisme Degradasi Anggun (Graceful Degradation) dan otonomi lokal (island-mode operation). Apabila terjadi pemutusan kabel optik antar-pulau akibat bencana alam, klaster Mini-PC AI di tingkat provinsi maupun kabupaten/kota pada pulau terdampak secara otomatis beroperasi sebagai pusat komando otonom (local sovereign core), sehingga deteksi ancaman siber dan verifikasi hoaks di tingkat kecamatan hingga dusun tetap berjalan tanpa kelumpuhan sistem.
 
-### 3.2 Struktur Hierarki Komputasi Lima Tingkat
+### 3.2 Struktur Hierarki Komputasi Lima Tingkat Berbasis Efisiensi Fisik
 
-Di dalam masing-masing zona kepulauan, infrastruktur perangkat keras disusun secara berjenjang mengikuti struktur administrasi pemerintahan Indonesia dalam lima tingkatan komputasi:
+Guna menghindari pembengkakan belanja modal (CAPEX) dan beban pemeliharaan fisik (maintenance) di ratusan ribu titik terpencil, pengadaan perangkat keras khusus (dedicated hardware) dibatasi secara strategis hanya pada 7.840 titik administratif utama (Tingkat 1 hingga Tingkat 3). Sementara itu, Tingkat 4 dan Tingkat 5 dijalankan melalui pemanfaatan perangkat yang sudah ada (co-location dan Bring Your Own Device / BYOD).
+```
+[ TINGKAT 1: PROVINSI (38 Titik) ]          --> Klaster Mini-AI Unified Memory 256-512 GB (~400 W)
+               │                                  (Co-location Ruang Server Pemprov)
+[ TINGKAT 2: KABUPATEN/KOTA (514 Titik) ]   --> Mini-PC AI Unified Memory 64-128 GB (~140 W)
+               │                                  (Kantor Pemkab/Pemkot / Sentral Telkom)
+[ TINGKAT 3: KECAMATAN (7.288 Titik) ]      --> Mini-PC Edge NPU 32 GB + UPS Mikro (~50 W)
+               │                                  (Kantor Kecamatan / Menara BTS Eksisting)
+[ TINGKAT 4: DESA/KELURAHAN (83.763 Titik)] --> Software Gateway / Router Eksisting (~10 W)
+               │                                  (Menumpang Perangkat Kantor Desa / Wi-Fi BUMDes)
+[ TINGKAT 5: DUSUN/RADIUS (250.000 Titik)]  --> Aplikasi Relawan Acak / BYOD (~0 W Tambahan)
+                                                  (Smartphone Warga RAM 4-6 GB + Model 1,58-bit)
+```
+
+#### Komparasi Perangkat Keras Komputasi Tepi (High-Density Edge AI)
+
+Penggantian gedung pusat data raksasa menjadi simpul komputasi mini di tingkat Provinsi dan Kabupaten/Kota dimungkinkan oleh hadirnya prosesor berarsitektur memori terpadu (unified memory) generasi terbaru yang mampu memuat model bahasa ratusan miliar parameter secara lokal dengan daya listrik ratusan Watt saja. Berikut adalah komparasi objektif tiga platform perangkat keras utama yang dievaluasi sebagai tulang punggung Tingkat 1 dan Tingkat 2:
 
 ```
-[ TINGKAT 1: PROVINSI (38 Titik) ]         --> Sovereign Core Cloud (2 MW / titik)
-               │
-[ TINGKAT 2: KABUPATEN/KOTA (514 Titik) ]  --> Modular Micro-DC (50 kW / titik)
-               │
-[ TINGKAT 3: KECAMATAN (7.288 Titik) ]     --> Ruggedized Telco Edge (1,5 kW / titik)
-               │
-[ TINGKAT 4: DESA/KELURAHAN (83.763 Titik)]--> Guardian Node Mini-PC (20 W / titik)
-               │
-[ TINGKAT 5: DUSUN/RADIUS (250.000 Titik)] --> Perangkat Relawan Acak (5 W / titik)
+| Platform Perangkat Keras | Platform Perangkat Keras | Kapasitas Unified Memory & Bandwidth | Kapasitas Model AI Lokal | Daya Puncak & Estimasi Harga | Evaluasi Kesesuaian Siskamling Digital |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Lenovo ThinkStation PGX (Acuan Standar CUDA) | NVIDIA GB10 Grace Blackwell (ARM64 + Tensor Core FP4) | 128 GB LPDDR5x (273 GB/s), mendukung interconnect 200 Gb/s | Hingga 200B parameter (405B jika 2 unit digabung)| ~240 W / unit (± Rp65 – Rp90 Juta) | Ideal untuk Tingkat 1 (Provinsi) yang membutuhkan ekosistem CUDA matang untuk pelatihan ulang (retraining) model adat daerah. |
+| Apple Mac Studio (M3 Ultra / M4 Max) | Apple Silicon ARM64 dengan akselerator matriks terintegras | 128 GB (546 GB/s) hingga 512 GB (800+ GB/s) | 120B hingga 405B+ parameter secara tunggal | ~140–270 W / unit (± Rp65 – Rp180 Juta) | Memory bandwidth tertinggi (2–3× lebih cepat), unggul untuk Dewan Hakim Multi-Agen berkecepatan tinggi di Provinsi besar. |
+| Mini-PC AMD Ryzen AI Max+ 395 (Strix Halo / Zyrex Apex / GMKtec) | AMD Zen 5 (x86-64) + Radeon 8060S + NPU XDNA 2 | 64 GB – 128 GB LPDDR5X-8000 (~256 GB/s) | 70B – 120B+ parameter (dengan kuantisasi Q4/IQ2) | ~120–140 W / unit (± Rp35 – Rp65 Juta) | Paling ekonomis dan kompatibel (x86-64); pilihan utama untuk 514 Kabupaten/Kota tanpa perlu kompilasi ulang paket Linux. |
+
 ```
 
-Rincian spesifikasi perangkat keras, kapasitas pemrosesan, dan jalur konektivitas pada kelima tingkatan tersebut dijabarkan pada tabel berikut:
 
-Tingkatan Wilayah	Lokasi Penempatan	Arsitektur Perangkat Keras	Jalur Konektivitas & Redundansi
+### 3.3 Kuantisasi Berjenjang (Tiered Sub-4-Bit Quantization) dan Peran Satelit LEO
 
-**Tingkat 1:** Provinsi (38 Titik)	Gedung Data Center Tier-3 di ibu kota provinsi.	Klaster server berkinerja tinggi dengan akselerator GPU untuk pelatihan ulang model AI daerah (regional retraining).	Cincin serat optik bawah laut utama (Subsea Ring) dan cadangan satelit orbit rendah (LEO).
+Pada rancangan konvensional, penerapan kuantisasi 4-bit (INT4) secara seragam menimbulkan dua masalah: di tingkat pusat analisis nuansa bahasa daerah mengalami penurunan akurasi, sedangkan di ponsel masyarakat kelas menengah ke bawah (RAM 4–6 GB) model berukuran 7B–8B parameter masih terlalu berat dijalankan. Untuk mencapai efisiensi memori dan komputasi di atas 50% hingga 80%, arsitektur ini menerapkan Kuantisasi Berjenjang (Tiered Quantization) yang dipadukan dengan kompresi KV Cache dan arsitektur Sparse Mixture-of-Experts (MoE):
 
-**Tingkat 2:** Kab/Kota (514 Titik)	Kontainer Modular Micro-DC di kantor Pemkab/Pemkot atau sentral telekomunikasi.	Server Hyperconverged Infrastructure (HCI) dengan penyimpanan Vector Database kamus adat, bahasa lokal, dan daftar tokoh terverifikasi.	Jaringan tulang punggung (backbone) optik nasional, genset otonom 72 jam, dan satelit SATRIA-1 untuk daerah 3T.
+```
+| Tingkatan Simpul | Skema Kuantisasi & Kompresi |Rasio Penghematan Memori (vs FP16) | Ukuran Model & Konsumsi RAM | Fungsi Operasional di Lapangan |
+| :--- | :--- | :--- | :--- | :--- |
+| Tingkat 1: Provinsi (38 Titik) | FP8 / Q8_0 (8-bit) + Speculative Decoding | Hemat 50% dengan akurasi nyaris identik model asli (99,8%) | Model MoE 120B – 405B parameter (Memakan ~130–260 GB RAM) | Pelatihan ulang (federated aggregation), audit hukum adat lintas daerah, dan sintesis kebijakan strategis. |
+| Tingkat 2: Kab/Kota (514 Titik) | Q4_K_M (Mixed-Precision) + KV Cache 4-bit (KIVI) | Hemat 72% – 78% dibandingkan FP16 | Model 70B – 120B parameter (Memakan ~42–68 GB RAM) | Menjalankan Dewan Hakim Multi-Agen, Vector Database kamus bahasa daerah, dan verifikasi hoaks lintas kecamatan. |
+| Tingkat 3: Kecamatan (7.288 Titik) | IQ3_XXS / Q4_K_S + Layer Pruning 20% | Hemat 80% – 85% dibandingkan FP16 | Model SLM 14B – 32B parameter (Memakan ~10–18 GB RAM) | Penyaringan trafik lokal (local traffic filtering), routing sinyal antar-desa, dan gerbang cadangan otonom. |
+| Tingkat 4 & 5: Desa & Ponsel Warga (BYOD) | BitNet b1.58 (Ternary -1, 0, +1) / IQ2_XXS | Hemat 88% – 92% dibandingkan FP16 (>65% lebih ringan dari INT4) | Model Mikro 1,5B – 3B parameter (Hanya memakan 400 – 850 MB RAM) | Deteksi phishing, tautan berbahaya, dan pencocokan pola hoaks secara instan di ponsel warga (RAM 4–6 GB) tanpa internet. |
+```
 
-**Tingkat 3:** Kecamatan (7.288 Titik)	Kabinet server tahan cuaca (ruggedized) di menara BTS seluler utama atau kantor kecamatan.	Server tepi (Edge Server) berdaya 1,5 kW untuk penyaringan lalu lintas data lokal (local traffic filtering) dan penghubung antar-desa.	Serat optik darat (last-mile fiber) dan tautan gelombang mikro (microwave link) antar-bukit.
+#### Batasan Ilmiah Kuantisasi pada Satelit Orbit Rendah (LEO / SATRIA-1)
 
-**Tingkat 4:** Desa/Kelurahan (83.763 Titik)	Balai Desa atau kediaman operator simpul terpilih.	Mini-PC berbasis arsitektur ARM berdaya 20 Watt dengan Neural Processing Unit (NPU) terintegrasi dan pendingin pasif (fanless).	Modem seluler 4G/5G/Satelit serta suplai daya mandiri berbasis panel surya mikro 100 Wp dan baterai LiFePO4.
+Untuk menjangkau wilayah tertinggal, terdepan, dan terluar (3T), arsitektur ini memanfaatkan konstelasi satelit orbit rendah (Low Earth Orbit / LEO) serta satelit nasional SATRIA-1. Namun, berdasarkan evaluasi fisika radiasi antariksa, pemrosesan model AI terkuantisasi ekstrem (1,58-bit atau IQ2) tidak ditempatkan di atas satelit. Paparan radiasi kosmik di orbit rendah memicu fenomena Single Event Upsets (SEU) atau pembalikan bit memori (bit-flip), yang pada bobot terkuantisasi rendah dapat merusak parameter model secara fatal, di samping keterbatasan pembuangan panas (thermal dissipation) di ruang hampa.
 
-**Tingkat 5:** Dusun/RT (250.000 Titik)	Perangkat smartphone warga terpilih berdasarkan pemetaan radius (500 m – 2 km).	Perangkat kelas menengah (RAM minimal 8 GB) yang menjalankan aplikasi Bot Polisi Siber Full-Node.	Jaringan seluler reguler dan protokol jaringan lokal nirkabel (Wi-Fi Direct / Bluetooth Mesh).
+Oleh karena itu, satelit LEO dan SATRIA-1 difungsikan secara ketat sebagai saluran transmisi data darurat (dumb-pipe backhaul) dan jangkar stempel waktu (Chronometric Anchor) yang hanya mengirimkan paket metadata terkompresi berukuran beberapa kilobyte. Seluruh komputasi kuantisasi AI tetap dijalankan pada simpul darat yang mudah didinginkan dan dipelihara.
 
-### 3.3 Optimasi Model AI pada Perangkat Masyarakat (Hardware-Aware Edge AI)
+### 3.4 Implementasi Siskamling Digital Berbasis Radius dan Perlindungan Relawan
 
-Realitas pasar perangkat di Indonesia menunjukkan bahwa mayoritas smartphone yang digunakan masyarakat luas berada pada kelas menengah ke bawah dengan kapasitas memori terbatas (RAM 4 GB hingga 6 GB). Menjalankan model kecerdasan buatan berukuran besar secara penuh di perangkat berkapasitas rendah akan memicu kehabisan memori (out-of-memory), peningkatan suhu berlebih (thermal throttling), dan pemborosan baterai.
+Secara sosiologis, struktur teknis di atas menghidupkan kembali doktrin Sishankamrata dan tradisi Siskamling melalui pembagian wilayah NKRI ke dalam sel-sel spasial beradius 500 meter di kawasan perkotaan padat hingga 2 kilometer di wilayah pedesaan dan kepulauan. Di setiap sel radius, partisipasi warga dikelola melalui empat prinsip keamanan dan tata kelola:
 
-Untuk menjamin kompatibilitas yang inklusif, sistem ini menerapkan tiga teknik optimasi rekayasa perangkat lunak modern:
+1. Pemilihan Acak Terstratifikasi (Stratified Random Sampling) dengan Skema BYOD. Penunjukan relawan warga pemegang simpul penjaga (Guardian Node) dilakukan secara acak di antara pemilik ponsel eksisting (RAM minimal 4–6 GB) tanpa perlu pengadaan ratusan ribu ponsel baru oleh negara. Pengacakan ini mencegah monopoli pengaruh oleh elite lokal sekaligus menyulitkan aktor provokator untuk menyuap atau menargetkan simpul di suatu desa.
 
-1. Kompresi dan Kuantisasi Model (Model Quantization). Merujuk pada teknik kuantisasi jaringan saraf tiruan (Jacob et al., 2018), bobot model bahasa kecil (Small Language Model / SLM) dipadatkan dari presisi 32-bit floating-point (FP32) menjadi 4-bit integer (INT4). Teknik ini memangkas ukuran memori model hingga lebih dari 75% (menjadi di bawah 400 MB) sehingga mampu berjalan mulus pada perangkat masyarakat tanpa mengorbankan akurasi deteksi hoaks dan phishing.
+2. Privasi Pesan melalui Private Set Intersection (PSI). Mengingat keterbatasan komputasi pada ponsel masyarakat, verifikasi pesan mencurigakan antara ponsel warga dan simpul kecamatan tidak menggunakan Zero-Knowledge Proofs umum yang berat, melainkan protokol kriptografi ringan Private Set Intersection (PSI) berbasis Oblivious Pseudorandom Function (OPRF). Dengan metode ini, ponsel warga dapat memeriksa apakah sebuah pesan atau tautan masuk dalam daftar hoaks terverifikasi tanpa membocorkan isi percakapan pribadi maupun identitas pengirimnya.
 
-2. Arsitektur Eksekusi Terbelah (Split-Brain Execution). Perangkat warga dengan spesifikasi rendah hanya menjalankan Modul Refleks Cepat (lightweight client) berbasis aturan deterministik ringan untuk memblokir tautan berbahaya. Tugas analisis kontekstual yang lebih berat dialihkan (offloading) ke perangkat Simpul Penjaga (Guardian Node) di dalam radius terdekatnya melalui protokol komunikasi lokal terenkripsi.
+3. Anonimitas Simpul dan Penghapusan Jarak Jauh (Node Anonymity & Remote Wipe). Di wilayah dengan kerawanan konflik sosial tinggi, identitas relawan pemegang simpul dirahasiakan secara kriptografis (pseudonymous attestation). Apabila perangkat relawan hilang atau dirampas secara paksa, simpul kecamatan secara otomatis memutus sertifikat akses dan menjalankan penghapusan memori jarak jauh (remote wipe) sehingga data pangkalan lokal tidak dapat disalahgunakan.
 
-3. Validasi Tanpa Pengetahuan (Zero-Knowledge Verification). Saat perangkat warga mengirimkan kueri verifikasi pesan mencurigakan ke perangkat Simpul Penjaga di radiusnya, sistem menggunakan skema kriptografi berbasis Zero-Knowledge Proofs dan Homomorphic Hashing. Dengan demikian, perangkat simpul dapat memvalidasi apakah suatu informasi tergolong hoaks atau serangan siber tanpa dapat membaca isi percakapan pribadi maupun identitas pengirimnya.
-
-### 3.4 Implementasi Doktrin Siskamling Digital Berbasis Pemetaan Radius
-
-Secara sosiologis dan strategis, arsitektur infrastruktur di atas menghidupkan kembali doktrin Sistem Pertahanan dan Keamanan Rakyat Semesta (Sishankamrata) serta tradisi Siskamling ke dalam wujud Siskamling Digital (Total Cyber Defense). Pemerintah melakukan intervensi kebijakan melalui pemetaan koordinat spasial seluruh wilayah NKRI ke dalam sel-sel radius (radius 500 meter di kawasan perkotaan padat hingga radius 2 kilometer di wilayah pedesaan dan kepulauan).
-
-Di dalam setiap sel radius tersebut, sistem menetapkan satu orang warga pemegang perangkat Simpul Penjaga (Guardian Node) dengan tata kelola sebagai berikut:
-
-• Pemilihan Acak Terstratifikasi (Stratified Random Sampling). Penunjukan warga pemegang perangkat simpul dilakukan secara acak di dalam populasi sel radius yang memenuhi syarat dasar. Pendekatan acak ini mencegah monopoli kekuasaan oleh elite lokal tertentu serta menciptakan efek ketidakterdugaan (security through unpredictability) yang menyulitkan aktor peretas maupun penyebar provokasi untuk menyuap atau menargetkan simpul penjaga di suatu desa.
-
-• Pelatihan Kontekstual (Civic & Digital Coaching). Warga yang terpilih diberikan pelatihan intensif mengenai literasi keamanan siber, etika privasi data, serta pemahaman standar Geo-Fenced ANSI. Warga terlatih ini berperan sebagai validator konteks budaya di tingkat akar rumput apabila bot mengeluarkan peringatan dini hoaks atau usulan evaluasi aturan lokal.
-
-• Rotasi Berkala dan Insentif Berkelanjutan. Untuk menjaga integritas dan mencegah kejenuhan (burnout), penugasan pemegang simpul dirotasi secara acak setiap 12 hingga 24 bulan sekali, disertai pemberian insentif kuota komunikasi dan dukungan energi mandiri dari negara.
+4. Rotasi Berkala dan Insentif Kuota Data. Penugasan relawan dirotasi secara acak setiap 12 hingga 24 bulan sekali dengan dukungan insentif paket data komunikasi dan pelatihan literasi digital dasar, sehingga mencegah kejenuhan (burnout) sekaligus memperluas literasi pertahanan siber di tengah masyarakat.
 
 **Daftar Pustaka Parsial (Rujukan Bab III):**
 
 • *Bonomi, F., Milito, R., Zhu, J., & Addepalli, S. (2012). Fog Computing and Its Role in the Internet of Things. Proceedings of the First Edition of the MCC Workshop on Mobile Cloud Computing, 13–16.*
 
+• *Chen, H., Laine, K., & Rindal, P. (2017). Fast Private Set Intersection from Homomorphic Encryption. Proceedings of the 2017 ACM SIGSAC Conference on Computer and Communications Security (CCS), 1243–1255.*
+
 • *Jacob, B., Kligys, S., Chen, B., et al. (2018). Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference. Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2704–2713.*
 
-• *Shi, W., Cao, J., Zhang, Q., Li, Y., & Xu, L. (2016). Edge Computing: Vision and Challenges. IEEE Internet of Things Journal, 3(5), 637–646.*
+• *Liu, Z., Yuan, J., Jin, H., et al. (2024). KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache. Proceedings of the 41st International Conference on Machine Learning (ICML).*
+
+• *Ma, S., Wang, H., Ma, L., et al. (2024). The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits. arXiv preprint arXiv:2402.17764.*
+
+• Shi, W., Cao, J., Zhang, Q., Li, Y., & Xu, L. (2016). Edge Computing: Vision and Challenges. IEEE Internet of Things Journal, 3(5), 637–646.*
+
+---
+
 
 # BAB IV
 
+
 ## ANALISIS KELAYAKAN ENERGI, ESTIMASI ANGGARAN, DAN PETA JALAN IMPLEMENTASI
 
+
 ### 4.1 Kalkulasi Kebutuhan Daya Listrik Nasional (Watt dan Giga Watt)
-Salah satu hambatan utama dalam pembangunan pusat data kecerdasan buatan konvensional adalah konsumsi energi listrik yang sangat masif. Namun, karena arsitektur Siskamling Digital mengandalkan komputasi tepi (edge computing) terdistribusi dan model bahasa terkompresi (quantized SLM), beban komputasi berat tidak menumpuk pada satu fasilitas raksasa.
 
-Mengacu pada standar efisiensi energi pusat data global yang dirumuskan oleh ***The Green Grid*** melalui metrik Power Usage Effectiveness (PUE) (*Belady et al., 2008*), perhitungan daya listrik nasional dibagi menjadi beban komputasi murni (IT Load) dan total daya fasilitas termasuk sistem pendingin serta cadangan kelistrikan (dengan asumsi rata-rata PUE nasional sebesar 1,5).
+Salah satu hambatan utama dalam pembangunan infrastruktur kecerdasan buatan skala nasional adalah konsumsi energi listrik yang masif serta kebutuhan sistem pendingin gedung pusat data konvensional. Namun, melalui pergeseran arsitektur menuju komputasi tepi berdensitas tinggi (Mini-PC AI), pemanfaatan kuantisasi berjenjang (BitNet 1,58-bit dan IQ2), serta pemfokusan perangkat keras fisik pada 7.840 titik administratif (Tingkat 1 hingga Tingkat 3), beban daya listrik nasional terpangkas secara drastis.
 
-| Tingkatan Infrastruktur | Volume Simpul | Daya per Titik | Total Daya Murni (IT Load) | Total Daya Fasilitas (PUE 1,5) |
+Mengacu pada standar efisiensi energi pusat data global yang dirumuskan oleh The Green Grid melalui metrik Power Usage Effectiveness (PUE) (Belady et al., 2008), perhitungan daya listrik dibagi menjadi beban komputasi murni (IT Load) dan total daya fasilitas termasuk pendingin ruangan serta UPS (dengan asumsi rata-rata PUE sebesar 1,3 untuk simpul Mini-PC AI yang jauh lebih dingin dibandingkan server rack konvensional):
+
+```
+| Tingkatan Infrastruktur |	Volume Simpul Fisik | Daya Puncak per Titik (IT Load) |	Total Daya Murni (IT Load) | Total Daya Fasilitas (PUE 1,3) |
 | :--- | ---: | ---: | ---: | ---: |
-| **Tingkat 1: Provinsi** (Regional Data Center Tier-3) | 38 titik | 2.000.000 W (2 MW) | 76,00 MW | 114,00 MW |
-| **Tingkat 2: Kab/Kota** (Modular Micro-DC) | 514 titik | 50.000 W (50 kW) | 25,70 MW | 38,55 MW |
-| **Tingkat 3: Kecamatan** (Ruggedized Edge Server) | 7.288 titik | 1.500 W (1,5 kW) | 10,93 MW | 16,40 MW |
-| **Tingkat 4: Desa/Kelurahan** (Guardian Node Mini-PC) | 83.763 titik | 20 W | 1,68 MW | 2,51 MW |
-| **Tingkat 5: Dusun/Radius** (Perangkat Relawan Acak) | 250.000 titik | 5 W (rata-rata) | 1,25 MW | 1,88 MW |
-| **TOTAL KEBUTUHAN NASIONAL** | **341.603 Simpul** | **—** | **115,56 MW (0,116 GW)** | **173,34 MW (0,173 GW)** |
+| Tingkat 1: Provinsi (Klaster Mini-AI) | 38 titik | 400 W | 15,20 kW | 19,76 kW |
+| Tingkat 2: Kab/Kota (Mini-PC AI 128 GB) | 514 titik |	140 W | 71,96 kW |	93,55 kW |
+| Tingkat 3: Kecamatan (Mini-PC Edge NPU) | 7.288 titik | 50 W | 364,40 kW | 473,72 kW |
+| Tingkat 4: Desa/Kelurahan (Gateway Eksisting) | 83.763 titik (Software) |	10 W (Beban tambahan) |	837,63 kW | 1.088,92 kW |
+| Tingkat 5: Dusun/Radius (Ponsel Warga BYOD) | 250.000 titik (Software) |	0 W (Beban jaringan) | 0,00 kW | 0,00 kW |
+| TOTAL KEBUTUHAN NASIONAL | 7.840 Titik Fisik (341.603 Simpul Aktif) |	— |	1,29 MW (0,0013 GW)	1,68 MW (0,0017 GW) |
+```
 
-Berdasarkan tabel kalkulasi di atas, total daya puncak yang dibutuhkan untuk menghidupkan seluruh sistem pertahanan siber dari pusat hingga 250.000 titik radius dusun hanya sebesar 173,34 Mega Watt (0,173 GW). Angka ini jauh berada di bawah kapasitas pusat data komersial terpasang di Indonesia maupun proyeksi pertumbuhan pusat data nasional yang melampaui 3 GW pada tahun 2030. Lebih jauh, kebutuhan daya pada Tingkat 4 dan Tingkat 5 sebesar 4,39 MW dapat dipasok secara mandiri di luar jaringan utama (off-grid) melalui integrasi Pembangkit Listrik Tenaga Surya (PLTS) mikro berkapasitas 100 Wp per desa, sejalan dengan program transisi energi pedesaan nasional.
+Catatan Margin Ekspansi: Apabila diperhitungkan kapasitas cadangan untuk ekspansi klaster GPU/NPU tambahan hingga 10 kali lipat di seluruh provinsi dan kabupaten/kota pada masa mendatang, total kebutuhan daya puncak nasional tetap berada jauh di bawah 18 MW (0,018 GW)—menghemat lebih dari 90% energi listrik dibandingkan arsitektur pusat data konvensional (173,34 MW / 0,173 GW). Di tingkat desa, kebutuhan daya tambahan sebesar ~1,09 MW dapat ditopang secara mandiri (off-grid) melalui integrasi Pembangkit Listrik Tenaga Surya (PLTS) mikro yang sudah tersedia pada menara telekomunikasi atau kantor desa.
 
-### 4.2 Estimasi Biaya Investasi Awal (CAPEX) dan Operasional (OPEX)
+### 4.2 Estimasi Biaya Investasi Awal (CAPEX) dan Operasional Berkelanjutan (OPEX)
 
-Untuk mengukur kelayakan fiskal, pembiayaan proyek ini dipisahkan menjadi belanja modal satu kali (Capital Expenditure / CAPEX) dan belanja operasional rutin tahunan (Operational Expenditure / OPEX) berdasarkan standar harga perangkat keras industri dan tarif dasar listrik tahun 2026.
+Untuk menjawab keterbatasan kapasitas fiskal negara (fiscal constraint), struktur pembiayaan dirancang dengan strategi penempatan bersama (co-location) pada gedung pemerintahan/menara BTS eksisting, pemanfaatan perangkat warga (BYOD), serta alokasi cadangan penggantian otomatis (spares pool) untuk menekan biaya perawatan di wilayah kepulauan.
 
-#### A. Rincian Belanja Modal Awal (CAPEX)
+Rincian Belanja Modal Awal (CAPEX Revisi)
 
+```
 | Komponen Investasi Infrastruktur | Volume | Estimasi Harga Satuan | Total Anggaran (Rupiah) |
 | :--- | ---: | ---: | ---: |
-| **1. Data Center Provinsi** (Konstruksi Tier-3 & Server AI 2 MW) | 38 titik | Rp300,00 Miliar | Rp11,40 Triliun |
-| **2. Modular Micro-DC Kab/Kota** (Kontainer Server 50 kW + Genset) | 514 titik | Rp3,50 Miliar | Rp1,80 Triliun |
-| **3. Edge Server Kecamatan** (Kabinet Ruggedized + UPS 8 Jam) | 7.288 titik | Rp150,00 Juta | Rp1,09 Triliun |
-| **4. Posko Desa** (Mini-PC ARM NPU + PLTS 100 Wp + Modem) | 83.763 titik | Rp8,00 Juta | Rp670,10 Miliar |
-| **5. Relawan Dusun** (Smartphone RAM 8 GB + Modul Coaching) | 250.000 titik | Rp3,50 Juta | Rp875,00 Miliar |
-| **6. Riset Core AI**, Standar Geo-ANSI & Integrasi Satelit 3T | 1 Ekosistem | Rp2,00 Triliun | Rp2,00 Triliun |
-| **TOTAL ESTIMASI INVESTASI AWAL (CAPEX)** | **—** | **—** | **Rp17,84 Triliun** |
+| 1. Simpul Provinsi (Klaster Mini-AI 256–512 GB + Co-location Ruang Server) | 38 titik | Rp250,00 Juta | Rp9,50 Miliar |
+| 2. Simpul Kab/Kota (Mini-PC AI 64–128 GB + Vector DB Adat + UPS) | 514 titik | Rp35,00 Juta | Rp17,99 Miliar |
+| 3. Simpul Kecamatan (Mini-PC Edge NPU 32 GB + Kabinet Pelindung) | 7.288 titik | Rp15,00 Juta | Rp109,32 Miliar |
+| 4. Integrasi Perangkat Lunak Desa (Software Gateway & Modul PLTS Mikro 3T) | 83.763 titik | Rp5,00 Juta (rata-rata) |	Rp418,82 Miliar |
+| 5. Pemberdayaan Relawan Dusun (Aplikasi BYOD + Subsidi Perangkat Wilayah 3T) | 250.000 titik | Rp1,20 Juta (rata-rata) | Rp300,00 Miliar |
+| 6. Cadangan Unit Pengganti (Hardware Spares Pool 15% Tingkat 1–3) | 1.176 unit | — | Rp20,52 Miliar |
+| 7. Riset Inti Sovereign Edge AI, Kuantisasi BitNet, Kriptografi & Satelit 3T | 1 Ekosistem |	Rp1,50 – Rp2,12 Triliun | Rp1,50 – Rp2,12 Triliun |
+| TOTAL ESTIMASI INVESTASI AWAL (CAPEX) | 341.603 Simpul | — | Rp2,38 – Rp3,00 Triliun |
+```
 
-#### B. Rincian Belanja Operasional Tahunan (OPEX)
 
-1. Biaya Konsumsi Listrik Nasional (± Rp2,28 Triliun/tahun). Dihitung dari beban puncak 173,34 MW yang beroperasi selama 8.760 jam per tahun (1.518.458.400 kWh) dengan asumsi tarif listrik industri/pemerintah rata-rata Rp1.500 per kWh.
+Grafik Perbandingan Efisiensi Anggaran CAPEX (Arsitektur Konvensional vs Revisi Edge AI)
+```
+Arsitektur Konvensional (Gedung DC + 250rb Ponsel Baru)
+[██████████████████████████████████████████████████] Rp17,84 Triliun (100%)
 
-2. Konektivitas Jaringan, Satelit 3T, Pemeliharaan, dan Insentif Relawan (± Rp4,50 Triliun/tahun). Mencakup biaya sewa jalur serat optik backbone, kapasitas satelit orbit rendah (LEO/SATRIA-1) untuk daerah terpencil, pemeliharaan perangkat keras, serta insentif kuota komunikasi dan pelatihan berkala (re-coaching) bagi 333.763 operator desa dan relawan acak dusun.
+Arsitektur Revisi (Mini-PC AI + Kuantisasi Sub-4-Bit + BYOD)
+[███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] Rp2,38 – Rp3,00 Triliun (~14–17%)
+                                                     (Penghematan ± Rp14,84 – Rp15,46 Triliun)
+```
+Rincian Belanja Operasional Tahunan (OPEX Berkelanjutan)
 
-3. Total Belanja Operasional Tahunan (OPEX): ± Rp6,78 Triliun per tahun (atau setara dengan ± Rp565 Miliar per bulan).
+Agar biaya operasional dan pemeliharaan (maintenance) di 38 provinsi tetap terkendali tanpa membebani APBN setiap tahun, sistem menerapkan pembaruan jarak jauh tanpa sentuhan (Zero-Touch Over-The-Air / OTA berbasis sistem operasi immutable A/B) serta pengiriman paket metadata terkompresi melalui jalur satelit:
 
-### 4.3 Analisis Rasio Biaya-Manfaat: Komparasi Investasi Sistem terhadap Dampak Ekonomi Instabilitas Sosial
+1. Biaya Konsumsi Listrik Nasional (± Rp22,10 Miliar/tahun). Dihitung dari beban puncak fasilitas 1,68 MW yang beroperasi penuh selama 8.760 jam per tahun (14.716.800 kWh) dengan asumsi tarif listrik pemerintah Rp1.500 per kWh.
 
-Dalam perspektif ekonomi publik dan manajemen risiko nasional (Cost-Benefit Analysis, Boardman et al., 2018), alokasi investasi awal sebesar Rp17,84 Triliun memiliki tingkat efisiensi fiskal yang sangat tinggi apabila dikomparasikan secara langsung dengan besarnya kerugian ekonomi yang ditimbulkan oleh instabilitas keamanan, gesekan sosial berbasis hoaks, dan kejahatan siber di Indonesia.
+2. Sewa Jalur Optik, Satelit LEO/SATRIA-1 (Metadata-Only), dan Pemeliharaan (± Rp450,00 Miliar/tahun). Karena satelit LEO dan SATRIA-1 hanya digunakan untuk mengirim paket hash dan metadata teks berukuran kilobyte (bukan streaming data mentah), kebutuhan kapasitas bandwidth satelit terpangkas hingga 95%. Kerusakan perangkat keras di kecamatan ditangani melalui mekanisme tukar cepat (swap) dari stok spares pool 15% di tingkat kabupaten/kota tanpa perlu mengirim teknisi khusus ke pelosok.
 
-• Kerugian Ekonomi Nyata Akibat Disinformasi dan Instabilitas Sosial (Cost of Social Instability). Peristiwa kerusuhan sosial di sejumlah wilayah Papua pada awal Desember 2026—yang dipicu oleh penyebaran disinformasi lintas wilayah—memperlihatkan efek domino kerusakan ekonomi yang masif. Dalam hitungan hari, instabilitas keamanan menyebabkan kerusakan ratusan bangunan dan kendaraan, memaksa lebih dari sebelas ribu warga mengungsi, serta melumpuhkan aktivitas pasar tradisional, sektor ritel, dan Usaha Mikro, Kecil, dan Menengah (UMKM). Lebih jauh, terputusnya rantai pasok distribusi barang kebutuhan pokok memicu lonjakan harga drastis di daerah, menurunkan iklim kepercayaan investor, serta menimbulkan kerugian tidak kasat mata (invisible economic loss) berupa hilangnya pendapatan harian masyarakat dan eksodus pelaku usaha. Apabila akumulasi kerugian kerusakan fisik, biaya mobilisasi aparat keamanan, anggaran tanggap darurat pengungsi, serta hilangnya perputaran Produk Domestik Regional Bruto (PDRB) akibat konflik sosial digabungkan dengan kerugian masyarakat akibat penipuan siber (scam) nasional yang mencapai triliunan rupiah per tahun, maka biaya pemulihan pasca-krisis jauh melampaui biaya pembangunan sistem pencegahan dini.
+3. Insentif Kuota Komunikasi dan Pelatihan Relawan (± Rp480,00 Miliar/tahun). Mencakup dukungan paket data komunikasi bulanan dan pelatihan literasi digital berkala (re-coaching) bagi 333.763 operator desa dan relawan acak dusun (rata-rata ± Rp120.000 per orang/bulan).
 
-• Proporsi Minimal terhadap Postur APBN. Dengan skala Anggaran Pendapatan dan Belanja Negara (APBN) di kisaran Rp3.500 Triliun per tahun, total belanja modal (CAPEX) sebesar Rp17,84 Triliun hanya setara dengan ± 0,51% dari APBN satu tahun. Apabila skema pembiayaannya dibagi secara bertahap selama lima tahun masa pembangunan (multi-year budget), beban fiskal tahunannya hanya berkisar Rp3,57 Triliun per tahun (sekitar 0,10% dari APBN), sementara aset infrastruktur yang terbangun memiliki masa pakai produktif 5 hingga 7 tahun untuk menjaga stabilitas keamanan dan ekonomi di seluruh 38 provinsi.
+4. Total Belanja Operasional Tahunan (OPEX): ± Rp952,10 Miliar per tahun (atau sekitar Rp79,34 Miliar per bulan)—turun lebih dari 85% dibandingkan estimasi OPEX arsitektur konvensional sebesar Rp6,78 Triliun per tahun.
 
-• Efisiensi Biaya melalui Strategi Penempatan Bersama (Co-Location). Biaya konstruksi fisik dan penyediaan pasokan daya di tingkat kecamatan hingga desa dapat ditekan lebih jauh melalui sinergi pemanfaatan aset infrastruktur negara yang telah beroperasi. Penempatan perangkat Edge Server dan Guardian Node dapat diintegrasikan langsung pada menara telekomunikasi BAKTI Komdigi, kantor kecamatan, balai desa, maupun fasilitas layanan publik daerah yang sudah memiliki jaringan listrik dan konektivitas internet aktif.
+### 4.3 Analisis Rasio Biaya-Manfaat: Komparasi Investasi terhadap Dampak Instabilitas Sosial
+
+Dalam perspektif ekonomi publik dan manajemen risiko nasional (Cost-Benefit Analysis, Boardman et al., 2018), alokasi CAPEX sebesar Rp2,38 – Rp3,00 Triliun memberikan rasio pengembalian perlindungan (return on prevention) yang luar biasa tinggi apabila dibandingkan dengan kerugian ekonomi nyata akibat konflik sosial berbasis hoaks dan kejahatan siber:
+
+• Kerugian Ekonomi Akibat Disinformasi dan Kerusuhan Sosial (Cost of Social Instability). Tragedi kerusuhan sosial di sejumlah wilayah Papua pada awal Desember 2026—yang dipicu oleh penyebaran hoaks lintas wilayah—mengakibatkan kerusakan ratusan bangunan dan kendaraan, memaksa lebih dari sebelas ribu warga mengungsi, serta melumpuhkan aktivitas pasar tradisional, sektor ritel, dan UMKM lokal. Terputusnya rantai pasok distribusi barang memicu lonjakan harga drastis dan menggerus Produk Domestik Regional Bruto (PDRB) daerah. Apabila kerugian fisik, biaya mobilisasi aparat keamanan, anggaran darurat pengungsi, serta kerugian penipuan siber (scam) nasional yang mencapai triliunan rupiah per tahun digabungkan, biaya pemulihan pasca-krisis dalam satu kejadian besar saja sudah melampaui seluruh biaya pembangunan sistem pencegahan dini ini.
+
+• Sangat Ringan terhadap Postur APBN. Dengan skala APBN Indonesia di kisaran Rp3.500 Triliun per tahun, total belanja modal (CAPEX) maksimal Rp3,00 Triliun hanya setara dengan ± 0,085% dari APBN satu tahun. Jika skema pembiayaannya dibagi secara bertahap selama lima tahun masa pembangunan (multi-year budget), beban fiskal tahunannya hanya berkisar Rp476 – Rp600 Miliar per tahun (sekitar 0,017% dari APBN), angka yang sangat realistis untuk didanai bersama melalui konsorsium kementerian dan lembaga terkait.
 
 ### 4.4 Peta Jalan Implementasi (Software-First & Phased Rollout)
 
-Untuk menghindari pembengkakan anggaran di awal dan memastikan kesiapan teknologi di lapangan, implementasi sistem dijalankan dengan strategi Software-First (mendahulukan pengembangan perangkat lunak sebelum pembangunan fisik pusat data secara penuh) melalui empat fase bertahap selama lima tahun:
+Implementasi dijalankan dengan strategi Software-First (mematangkan perangkat lunak, algoritma kuantisasi, dan kriptografi sebelum pengadaan perangkat keras massal) melalui empat fase bertahap selama lima tahun:
 
 ```
-[ FASE 1: TAHUN 1 ]       --> Pengembangan Core AI, Trias Politika & Uji Coba On-Device
+[ FASE 1: TAHUN 1 ]       --> Pengembangan Core AI, Trias Politika, Kuantisasi BitNet & Uji On-Device
         │
-[ FASE 2: TAHUN 2 ]       --> Pilot Project Siskamling Digital di Wilayah Rawan Konflik & 3T
+[ FASE 2: TAHUN 2 ]       --> Pilot Project di Wilayah Rawan Konflik & 3T (Papua, Maluku, Perbatasan)
         │
-[ FASE 3: TAHUN 3 - 4 ]   --> Pembangunan Micro-DC Kab/Kota & Integrasi 7 Zona Kepulauan
+[ FASE 3: TAHUN 3 - 4 ]   --> Gelar 7.288 Edge Kecamatan & 514 Mini-PC AI Kab/Kota (7 Zona Kepulauan)
         │
-[ FASE 4: TAHUN 5 ]       --> Penyelesaian 38 Data Center Provinsi & Otonomi Nasional Penuh
+[ FASE 4: TAHUN 5 ]       --> Konsolidasi 38 Klaster Provinsi & Otonomi Ketahanan Digital Nasional
 
 ```
 
-• **Fase 1 (Tahun ke-1):** Pengembangan Perangkat Lunak dan On-Device AI. Fokus pada pembuatan engine Bot Polisi Siber, penyusunan kode etik (Code of Conduct), arsitektur Trias Politika algoritma, serta pengujian model bahasa terkompresi (INT4 Quantization) pada perangkat smartphone masyarakat.
+• **Fase 1 (Tahun ke-1):** Pengembangan Perangkat Lunak dan Kuantisasi On-Device. Fokus pada pembangunan engine Bot Polisi Siber, Trias Politika Algoritma, protokol privasi Private Set Intersection (PSI), serta pengujian model terkuantisasi 1,58-bit (BitNet) pada ponsel warga (RAM 4–6 GB).
 
-• **Fase 2 (Tahun ke-2):** Proyek Percontohan (Pilot Project) Wilayah Prioritas. Penerapan sistem pemetaan radius, random sampling relawan, dan pemasangan Guardian Node tingkat desa/kecamatan di wilayah dengan indeks kerawanan konflik sosial tinggi serta wilayah 3T (seperti zona Papua, Maluku, dan wilayah perbatasan).
+• **Fase 2 (Tahun ke-2):** Proyek Percontohan (Pilot Project) Wilayah Prioritas. Penerapan pemetaan radius, stratified random sampling relawan dengan perlindungan anonimitas, serta pemasangan simpul kecamatan dan integrasi satelit LEO/SATRIA-1 di wilayah dengan indeks kerawanan konflik sosial tinggi dan wilayah 3T (zona Papua, Maluku, dan kawasan perbatasan).
 
-• **Fase 3 (Tahun ke-3 hingga ke-4):** Gelar Infrastruktur Micro-DC Kabupaten/Kota. Pembangunan 514 unit Modular Micro-DC di tingkat kabupaten/kota beserta integrasi pangkalan data standar Geo-Fenced ANSI dan kamus bahasa/adat daerah bersama pemerintah daerah dan tokoh masyarakat.
+• **Fase 3 (Tahun ke-3 hingga ke-4):** Gelar Infrastruktur Mini-PC AI Kabupaten/Kota dan Kecamatan. Penempatan 514 unit Mini-PC AI (128 GB Unified Memory) di tingkat kabupaten/kota dan 7.288 unit Edge NPU di tingkat kecamatan beserta integrasi pangkalan data standar Geo-Fenced ANSI dan kamus adat daerah.
 
-• **Fase 4 (Tahun ke-5):** Konsolidasi 38 Sovereign Data Center Provinsi. Penyelesaian pembangunan dan integrasi penuh 38 pusat data provinsi dalam 7 Zona Kepulauan Otonom, sehingga Indonesia mencapai kemandirian dan ketahanan digital semesta secara paripurna.
+• **Fase 4 (Tahun ke-5):** Konsolidasi 38 Klaster Provinsi dan Otonomi Nasional. Penyelesaian integrasi 38 klaster provinsi dalam 7 Zona Kepulauan Otonom dengan kemampuan island-mode operation penuh di seluruh wilayah NKRI.
 
 **Daftar Pustaka Parsial (Rujukan Bab IV):**
 
@@ -329,37 +388,42 @@ Untuk menghindari pembengkakan anggaran di awal dan memastikan kesiapan teknolog
 
 • *Boardman, A. E., Greenberg, D. H., Vining, A. R., & Weimer, D. L. (2018). Cost-Benefit Analysis: Concepts and Practice (5th ed.). Cambridge University Press.*
 
+---
+
+
 # BAB V
+
 
 ## PENUTUP
 
-## 5.1 Kesimpulan
 
-Berdasarkan kajian arsitektur teknologi, landasan etika algoritma, topologi infrastruktur kepulauan, serta analisis kelayakan energi dan ekonomi yang telah diuraikan dalam proposal ini, dapat ditarik lima kesimpulan strategis sebagai berikut:
+### 5.1 Kesimpulan
+
+Berdasarkan kajian arsitektur kecerdasan buatan adaptif, landasan etika algoritma, topologi infrastruktur kepulauan berdensitas tinggi, strategi kuantisasi berjenjang, serta analisis kelayakan energi dan fiskal yang telah diuraikan dalam proposal ini, dapat ditarik lima kesimpulan strategis sebagai berikut:
 
 1. Transformasi Pertahanan Siber Adaptif dan Terkendali. Pengembangan Bot Polisi Siber berbasis Continual Learning memungkinkan sistem pertahanan digital terus belajar menghadapi modus ancaman baru secara mandiri. Risiko salah belajar (catastrophic forgetting), bias kognitif, dan benturan kepentingan (algorithmic conflict of interest) dapat dimitigasi secara sistematis melalui penerapan Trias Politika Algoritma (pemisahan Agen Sensor, Dewan Hakim Multi-Agen, dan Zero-Interest Watchdog), Self-Reflective Code of Conduct berbasis Explainable AI, serta penempatan otoritas keputusan akhir tetap di tangan manusia (human-in-the-loop).
 
 2. Kedaulatan Nilai dan Budaya melalui Geo-Fenced ANSI. Keamanan digital di Indonesia menuntut pendekatan penyelarasan pluralistik (pluralistic alignment). Melalui standar teknis dinamis berbasis koordinat geografis (Geo-Fenced ANSI), bot polisi siber mampu menyaring ancaman sekaligus menghormati lapisan hukum internasional, regulasi nasional (UU PDP), hingga adat istiadat dan kearifan lokal masyarakat setempat.
 
-3. Ketahanan Infrastruktur Kepulauan Otonom. Tantangan geografis Indonesia sebagai negara kepulauan (archipelago) diatasi melalui Topologi Kepulauan Otonom (Autonomous Archipelago Mesh) yang membagi 38 provinsi ke dalam 7 Zona Regional Kepulauan dan 5 tingkatan komputasi berjenjang hingga ke tingkat dusun. Desain ini menjamin kemampuan island-mode operation, di mana setiap pulau tetap mampu mendeteksi ancaman siber dan meredam hoaks pemicu konflik secara mandiri meskipun jalur komunikasi antar-pulau terputus.
+3. Ketahanan Infrastruktur Kepulauan Otonom (High-Density Edge AI). Tantangan geografis Indonesia sebagai negara kepulauan (archipelago) diatasi melalui Topologi Kepulauan Otonom (Autonomous Archipelago Mesh) yang membagi 38 provinsi ke dalam 7 Zona Regional Kepulauan. Pemusatan perangkat keras fisik berdensitas tinggi (Mini-PC AI dengan unified memory 64–512 GB) pada 7.840 titik administratif (Provinsi, Kabupaten/Kota, dan Kecamatan) menjamin kemampuan island-mode operation tanpa membebani negara dengan pembangunan gedung pusat data konvensional maupun pemeliharaan ratusan ribu perangkat keras di pelosok.
 
-4. Reaktualisasi Doktrin Sishankamrata melalui Siskamling Digital. Keterbatasan spesifikasi perangkat masyarakat umum diatasi secara inklusif melalui strategi pemetaan radius dan penunjukan relawan warga secara acak (stratified random sampling) sebagai pemegang perangkat Simpul Penjaga (Guardian Node). Pendekatan ini menghidupkan kembali tradisi gotong royong Siskamling ke dalam wujud Siskamling Digital yang berakar pada masyarakat.
+4. Kuantisasi Berjenjang Sub-4-Bit dan Reaktualisasi Siskamling Digital. Keterbatasan spesifikasi perangkat masyarakat umum (RAM 4–6 GB) diatasi secara inklusif melalui strategi kuantisasi berjenjang—termasuk model terner 1,58-bit (BitNet) yang memangkas ukuran memori lebih dari 65% dibandingkan INT4—serta protokol privasi Private Set Intersection (PSI) dan pemisahan peran satelit LEO/SATRIA-1 murni sebagai saluran metadata ringan (dumb-pipe backhaul). Di tingkat akar rumput, tradisi gotong royong Siskamling dihidupkan kembali melalui pemetaan radius dan penunjukan relawan warga secara acak (stratified random sampling berbasis Bring Your Own Device) yang dilindungi anonimitas simpul dan rotasi berkala.
 
-5. Kelayakan Energi dan Efisiensi Fiskal Negara. Pembangunan ekosistem ketahanan digital semesta di 341.603 titik simpul seluruh Indonesia hanya membutuhkan daya listrik puncak sekitar 173,34 MW (0,173 GW) dengan estimasi investasi awal (CAPEX) sebesar Rp17,84 Triliun (± 0,51% APBN satu tahun) dan biaya operasional (OPEX) sebesar Rp6,78 Triliun per tahun. Angka investasi pencegahan dini ini jauh lebih efisien dibandingkan kerugian ekonomi dan sosial yang timbul akibat kerusuhan massal berbasis disinformasi maupun kejahatan siber nasional.
+5. Kelayakan Energi dan Efisiensi Fiskal Negara. Pembangunan ekosistem ketahanan digital semesta yang menjangkau 341.603 simpul aktif (melalui 7.840 titik perangkat keras fisik dan 333.763 simpul perangkat lunak desa/dusun) membutuhkan daya listrik fasilitas puncak hanya 1,68 MW (dengan margin ekspansi jauh di bawah 0,018 GW / 18 MW). Estimasi investasi awal (CAPEX) berhasil ditekan menjadi Rp2,38 – Rp3,00 Triliun (± 0,085% APBN satu tahun, atau sekitar Rp476 – Rp600 Miliar/tahun dalam skema multi-year 5 tahun) dengan belanja operasional tahunan (OPEX) yang berkelanjutan sebesar ± Rp952,10 Miliar/tahun. Angka pencegahan dini ini jauh lebih efisien dibandingkan kerugian ekonomi dan sosial akibat kerusuhan massal berbasis disinformasi maupun kejahatan siber nasional.
 
 ### 5.2 Rekomendasi Kebijakan
 
 Untuk merealisasikan cetak biru Siskamling Digital ini dari tahap konseptual menuju implementasi nyata di tingkat nasional, direkomendasikan empat langkah strategis kepada para pemangku kebijakan:
 
-1. Pembentukan Konsorsium Riset Sovereign Edge AI Nasional. Pemerintah melalui Kementerian Komunikasi dan Digital (Komdigi), Badan Siber dan Sandi Negara (BSSN), serta Badan Riset dan Inovasi Nasional (BRIN) bersama perguruan tinggi perlu menginisiasi pengembangan engine Bot Polisi Siber terbuka (open-architecture) dengan fokus pada kompresi model bahasa lokal (quantized SLM) dan modul keamanan Trias Politika algoritma pada tahun pertama.
+1. Pembentukan Konsorsium Riset Sovereign Edge AI dan Kuantisasi Nasional. Pemerintah melalui Kementerian Komunikasi dan Digital (Komdigi), Badan Siber dan Sandi Negara (BSSN), serta Badan Riset dan Inovasi Nasional (BRIN) bersama perguruan tinggi perlu menginisiasi pengembangan engine Bot Polisi Siber terbuka (open-architecture) dengan fokus pada kuantisasi model bahasa lokal (BitNet 1,58-bit dan IQ2), protokol Private Set Intersection (PSI), serta modul keamanan Trias Politika Algoritma pada tahun pertama.
 
 2. Penyusunan Standar Nasional Geo-Fenced ANSI Bersama Dewan Adat dan Akademisi. Pembentukan komite lintas disiplin yang melibatkan ahli teknologi informasi, pakar hukum, sosiolog, antropolog, serta majelis adat di setiap provinsi untuk merumuskan pangkalan data kearifan lokal dan batasan etika digital (Code of Conduct) yang relevan dengan karakter tiap daerah.
 
-3. Peluncuran Proyek Percontohan (Pilot Project) di Wilayah Prioritas. Menguji coba skema pemetaan radius, random sampling relawan warga, dan pelatihan (coaching) pada wilayah dengan tingkat kerentanan konflik sosial tinggi serta wilayah 3T (seperti zona Papua, Maluku, dan kawasan perbatasan) guna mengukur efektivitas deteksi dini dan peredaman hoaks lintas wilayah.
+3. Peluncuran Proyek Percontohan (Pilot Project) di Wilayah Prioritas. Menguji coba skema pemetaan radius, stratified random sampling relawan warga berbasis BYOD dengan perlindungan anonimitas, serta pemasangan simpul Mini-PC Edge kecamatan yang terhubung dengan satelit SATRIA-1/LEO pada wilayah dengan tingkat kerawanan konflik sosial tinggi dan wilayah 3T (seperti zona Papua, Maluku, dan kawasan perbatasan).
 
-4. Penerapan Skema Pembiayaan Hibrida dan Pemanfaatan Aset Bersama (Co-Location). Mengalokasikan anggaran pembangunan secara bertahap selama lima tahun (multi-year budget), mengintegrasikan perangkat simpul desa dengan program elektrifikasi Pembangkit Listrik Tenaga Surya (PLTS) pedesaan, serta memanfaatkan menara BTS BAKTI dan fasilitas publik daerah sebagai lokasi penempatan Edge Server guna menghemat belanja infrastruktur.
+4. Penerapan Pembiayaan Multi-Year, Co-Location, dan Manajemen Spares Pool. Mengalokasikan anggaran pembangunan secara bertahap selama lima tahun (multi-year budget), memanfaatkan ruang server pemerintah daerah dan menara BTS BAKTI (co-location) untuk menekan biaya konstruksi, serta menerapkan pembaruan sistem operasi jarak jauh (Zero-Touch OTA) dan cadangan unit pengganti (spares pool 15%) guna menjamin keberlanjutan operasional jangka panjang.
 
-**DAFTAR PUSTAKA**
+***DAFTAR PUSTAKA***
 
 • *Bai, Y., Kadavath, S., Kundu, S., Askell, A., Kernion, J., Jones, A., ... & Kaplan, J. (2022). Constitutional AI: Harmlessness from AI Feedback. arXiv preprint arXiv:2212.08073.*
 
@@ -368,6 +432,8 @@ Untuk merealisasikan cetak biru Siskamling Digital ini dari tahap konseptual men
 • *Boardman, A. E., Greenberg, D. H., Vining, A. R., & Weimer, D. L. (2018). Cost-Benefit Analysis: Concepts and Practice (5th ed.). Cambridge University Press.*
 
 • *Bonomi, F., Milito, R., Zhu, J., & Addepalli, S. (2012). Fog Computing and Its Role in the Internet of Things. Proceedings of the First Edition of the MCC Workshop on Mobile Cloud Computing, 13–16.*
+
+• *Chen, H., Laine, K., & Rindal, P. (2017). Fast Private Set Intersection from Homomorphic Encryption. Proceedings of the 2017 ACM SIGSAC Conference on Computer and Communications Security (CCS), 1243–1255.*
 
 • *Christian, B. (2020). The Alignment Problem: Machine Learning and Human Values. W. W. Norton & Company.*
 
@@ -381,6 +447,10 @@ Untuk merealisasikan cetak biru Siskamling Digital ini dari tahap konseptual men
 
 • *Kirkpatrick, J., Pascanu, R., Rabinowitz, N., Veness, J., Desjardins, G., Rusu, A. A., ... & Hadsell, R. (2017). Overcoming catastrophic forgetting in neural networks. Proceedings of the National Academy of Sciences (PNAS), 114(13), 3521–3526.*
 
+• *Liu, Z., Yuan, J., Jin, H., Zhong, S., Xu, Z., Braverman, V., ... & Hu, X. (2024). KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache. Proceedings of the 41st International Conference on Machine Learning (ICML).*
+
+• *Ma, S., Wang, H., Ma, L., Wang, L., Wang, W., Huang, S., ... & Wei, F. (2024). The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits. arXiv preprint arXiv:2402.17764.*
+
 • *McMahan, B., Moore, E., Ramage, D., Hampson, S., & y Arcas, B. A. (2017). Communication-Efficient Learning of Deep Networks from Decentralized Data. Proceedings of the 20th International Conference on Artificial Intelligence and Statistics (AISTATS), 1273–1282.*
 
 • *Pemerintah Republik Indonesia. (2022). Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi. Lembaran Negara Republik Indonesia Tahun 2022 Nomor 196.*
@@ -390,11 +460,13 @@ Untuk merealisasikan cetak biru Siskamling Digital ini dari tahap konseptual men
 • *Sorensen, T., Moore, J., Fisher, J., Gordon, M., Mireshghallah, N., Rytting, C. M., ... & Choi, Y. (2024). A Roadmap to Pluralistic Alignment. Proceedings of the 41st International Conference on Machine Learning (ICML).*
 
 # KATA PENUTUP
+
+
 ## (EPILOG)
 
-Teknologi pada hakikatnya adalah cermin dari peradaban yang menciptakannya. Ketika kecerdasan buatan (*Artificial Intelligence*) dikembangkan semata-mata atas dasar efisiensi mesin dan kalkulasi ekonomi, ia berisiko menjadi entitas yang dingin, kaku, dan terasing dari nilai-nilai kemanusiaan. Namun, ketika teknologi dirajut bersama kearifan lokal, etika sosial, dan semangat gotong royong, ia bertransformasi menjadi perisai peradaban yang menjaga martabat serta keselamatan sesama.
+Teknologi pada hakikatnya adalah cermin dari peradaban yang menciptakannya. Ketika kecerdasan buatan (Artificial Intelligence) dikembangkan semata-mata atas dasar efisiensi mesin dan kalkulasi ekonomi, ia berisiko menjadi entitas yang dingin, kaku, dan terasing dari nilai-nilai kemanusiaan. Namun, ketika teknologi dirajut bersama kearifan lokal, etika sosial, dan semangat gotong royong, ia bertransformasi menjadi perisai peradaban yang menjaga martabat serta keselamatan sesama.
 
-Gagasan **Arsitektur Siskamling Digital** yang tertuang dalam naskah ini lahir dari sebuah keyakinan sederhana: bahwa pertahanan ruang digital Indonesia tidak boleh meminggirkan rakyatnya menjadi sekadar penonton atau korban. Sebagaimana pepatah lama yang mengajarkan bahwa manusia belajar sejak lahir hingga akhir hayat (*life is learning from birth until die*), sistem pertahanan siber pun harus dirancang untuk terus belajar, berefleksi, dan bertumbuh seiring dinamika zaman—namun tetap tunduk pada kompas moral dan kendali akhir di tangan manusia.
+Gagasan Arsitektur Siskamling Digital yang tertuang dalam naskah ini lahir dari sebuah keyakinan sederhana: bahwa pertahanan ruang digital Indonesia tidak boleh meminggirkan rakyatnya menjadi sekadar penonton atau korban. Sebagaimana pepatah lama yang mengajarkan bahwa manusia belajar sejak lahir hingga akhir hayat (life is learning from birth until die), sistem pertahanan siber pun harus dirancang untuk terus belajar, berefleksi, dan bertumbuh seiring dinamika zaman—namun tetap tunduk pada kompas moral dan kendali akhir di tangan manusia.
 
 Naskah ini tentu bukanlah titik akhir yang sudah sempurna, melainkan sebuah undangan terbuka untuk berdialog, menguji, dan menyempurnakan. Diperlukan sinergi lintas batas antara para insinyur perangkat lunak, akademisi, budayawan, pemangku kebijakan negara, hingga warga di pelosok dusun agar cetak biru ini dapat melompat dari lembaran kertas menjadi kenyataan yang melindungi setiap sudut Nusantara.
 
@@ -402,8 +474,6 @@ Akhir kata, semoga secercah pemikiran dari bumi Kalimantan Tengah ini dapat menj
 
 **Palangka Raya, Desember 2026**
 
-*Salam Ketahanan Digital Nusantara,*
+**Salam Ketahanan Digital Nusantara,**
 
 **Penyusun**
-
-
