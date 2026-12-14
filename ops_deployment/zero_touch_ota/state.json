@@ -1,0 +1,24 @@
+{
+  "active_slot": "slot_a",
+  "staged_slot": "slot_b",
+  "pending_trial": false,
+  "boot_failures": 0,
+  "slots": {
+    "slot_a": {
+      "name": "slot_a",
+      "release_id": "baseline-0.0.1",
+      "healthy": true
+    },
+    "slot_b": {
+      "name": "slot_b",
+      "release_id": "bps-ota-2026.12.14-rc1",
+      "healthy": false
+    }
+  },
+  "history": [
+    "STAGED_AND_SWITCHED: bps-ota-2026.12.14-rc1 -> slot_b (prev=slot_a)",
+    "HEALTH_FAIL: slot_b (bps-ota-2026.12.14-rc1) gagal (percobaan 1/2).",
+    "HEALTH_FAIL: slot_b (bps-ota-2026.12.14-rc1) gagal (percobaan 2/2).",
+    "ROLLBACK: kembali ke slot_a (baseline-0.0.1) dari slot_b."
+  ]
+}

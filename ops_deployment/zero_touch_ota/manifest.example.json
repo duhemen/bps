@@ -1,0 +1,40 @@
+{
+  "release_id": "bps-ota-2026.12.14-rc1",
+  "channel": "stable-edge",
+  "target_tiers": [
+    "tier2_regency",
+    "tier3_district",
+    "tier4_village"
+  ],
+  "target_zones": [
+    "zona_kalimantan",
+    "zona_sumatera",
+    "zona_jawa_madura"
+  ],
+  "rollout_policy": {
+    "mode": "zero-touch",
+    "max_boot_retries": 2,
+    "health_check_timeout_sec": 30,
+    "auto_rollback": true
+  },
+  "artifacts": [
+    {
+      "component": "core_runtime",
+      "version": "0.1.0",
+      "package_uri": "artifacts/core_runtime-0.1.0-linux-arm64.tar.zst",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 18450000,
+      "min_ram_mb": 850,
+      "signature_b64": "REPLACE_WITH_ED25519_SIGNATURE_BASE64"
+    },
+    {
+      "component": "edge_model_bitnet",
+      "version": "1.58b-202612",
+      "package_uri": "artifacts/edge_model_bitnet-1.58b-202612.gguf",
+      "sha256": "8f434346648f6b96df89dda901c5176b10a6d83961dd3c1ac88b59b2dc327aa4",
+      "size_bytes": 412000000,
+      "min_ram_mb": 850,
+      "signature_b64": "REPLACE_WITH_ED25519_SIGNATURE_BASE64"
+    }
+  ]
+}

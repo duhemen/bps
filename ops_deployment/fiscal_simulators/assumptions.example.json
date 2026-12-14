@@ -1,0 +1,58 @@
+{
+  "tiers": [
+    {
+      "tier_id": "tier1_province",
+      "label": "Tier 1 - Klaster Provinsi",
+      "active_nodes": 38,
+      "capex_per_node_idr": 250000000,
+      "install_per_node_idr": 25000000,
+      "opex_annual_per_node_idr": 48000000,
+      "include_in_spares": true
+    },
+    {
+      "tier_id": "tier2_regency",
+      "label": "Tier 2 - Simpul Kab/Kota",
+      "active_nodes": 514,
+      "capex_per_node_idr": 45000000,
+      "install_per_node_idr": 5000000,
+      "opex_annual_per_node_idr": 12000000,
+      "include_in_spares": true
+    },
+    {
+      "tier_id": "tier3_district",
+      "label": "Tier 3 - Edge Kecamatan",
+      "active_nodes": 7288,
+      "capex_per_node_idr": 12000000,
+      "install_per_node_idr": 2000000,
+      "opex_annual_per_node_idr": 3600000,
+      "include_in_spares": true
+    },
+    {
+      "tier_id": "tier4_village",
+      "label": "Tier 4 - Gateway Desa/Kelurahan",
+      "active_nodes": 83763,
+      "capex_per_node_idr": 2500000,
+      "install_per_node_idr": 500000,
+      "opex_annual_per_node_idr": 900000,
+      "include_in_spares": true
+    },
+    {
+      "tier_id": "tier5_byod",
+      "label": "Tier 5 - Relawan BYOD (Subsidi/Kuota)",
+      "active_nodes": 250000,
+      "capex_per_node_idr": 0,
+      "install_per_node_idr": 0,
+      "opex_annual_per_node_idr": 600000,
+      "include_in_spares": false
+    }
+  ],
+  "zone_weights": {
+    "zona_sumatera": 0.22,
+    "zona_jawa_madura": 0.34,
+    "zona_kalimantan": 0.10,
+    "zona_sulawesi": 0.12,
+    "zona_bali_nusra": 0.08,
+    "zona_maluku": 0.06,
+    "zona_papua": 0.08
+  }
+}

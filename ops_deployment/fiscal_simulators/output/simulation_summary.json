@@ -1,0 +1,116 @@
+{
+  "assumptions": {
+    "spares_ratio": 0.15,
+    "simulation_years": 5,
+    "include_tier5": false
+  },
+  "summary": {
+    "total_active_nodes": 91603,
+    "total_spares_nodes": 13743,
+    "total_provisioned_units": 105346,
+    "total_capex_idr": 439021500000.0,
+    "annual_opex_idr": 109615500000.0,
+    "total_opex_idr": 548077500000.0,
+    "total_capex_plus_opex_idr": 987099000000.0
+  },
+  "by_tier": [
+    {
+      "tier_id": "tier1_province",
+      "label": "Tier 1 - Klaster Provinsi",
+      "active_nodes": 38,
+      "spares_nodes": 6,
+      "total_provisioned_units": 44,
+      "capex_idr": 11950000000,
+      "annual_opex_idr": 1824000000,
+      "multi_year_opex_idr": 9120000000
+    },
+    {
+      "tier_id": "tier2_regency",
+      "label": "Tier 2 - Simpul Kab/Kota",
+      "active_nodes": 514,
+      "spares_nodes": 78,
+      "total_provisioned_units": 592,
+      "capex_idr": 29210000000,
+      "annual_opex_idr": 6168000000,
+      "multi_year_opex_idr": 30840000000
+    },
+    {
+      "tier_id": "tier3_district",
+      "label": "Tier 3 - Edge Kecamatan",
+      "active_nodes": 7288,
+      "spares_nodes": 1094,
+      "total_provisioned_units": 8382,
+      "capex_idr": 115160000000,
+      "annual_opex_idr": 26236800000,
+      "multi_year_opex_idr": 131184000000
+    },
+    {
+      "tier_id": "tier4_village",
+      "label": "Tier 4 - Gateway Desa/Kelurahan",
+      "active_nodes": 83763,
+      "spares_nodes": 12565,
+      "total_provisioned_units": 96328,
+      "capex_idr": 282701500000,
+      "annual_opex_idr": 75386700000,
+      "multi_year_opex_idr": 376933500000
+    }
+  ],
+  "by_zone": [
+    {
+      "zone": "zona_sumatera",
+      "weight": 0.22,
+      "estimated_active_nodes": 20153,
+      "estimated_spares_nodes": 3023,
+      "estimated_capex_idr": 96584730000.0,
+      "estimated_annual_opex_idr": 24115410000.0
+    },
+    {
+      "zone": "zona_jawa_madura",
+      "weight": 0.34,
+      "estimated_active_nodes": 31145,
+      "estimated_spares_nodes": 4673,
+      "estimated_capex_idr": 149267310000.0,
+      "estimated_annual_opex_idr": 37269270000.0
+    },
+    {
+      "zone": "zona_kalimantan",
+      "weight": 0.1,
+      "estimated_active_nodes": 9160,
+      "estimated_spares_nodes": 1374,
+      "estimated_capex_idr": 43902150000.0,
+      "estimated_annual_opex_idr": 10961550000.0
+    },
+    {
+      "zone": "zona_sulawesi",
+      "weight": 0.12,
+      "estimated_active_nodes": 10992,
+      "estimated_spares_nodes": 1649,
+      "estimated_capex_idr": 52682580000.0,
+      "estimated_annual_opex_idr": 13153860000.0
+    },
+    {
+      "zone": "zona_bali_nusra",
+      "weight": 0.08,
+      "estimated_active_nodes": 7328,
+      "estimated_spares_nodes": 1099,
+      "estimated_capex_idr": 35121720000.0,
+      "estimated_annual_opex_idr": 8769240000.0
+    },
+    {
+      "zone": "zona_maluku",
+      "weight": 0.06,
+      "estimated_active_nodes": 5496,
+      "estimated_spares_nodes": 825,
+      "estimated_capex_idr": 26341290000.0,
+      "estimated_annual_opex_idr": 6576930000.0
+    },
+    {
+      "zone": "zona_papua",
+      "weight": 0.08,
+      "estimated_active_nodes": 7328,
+      "estimated_spares_nodes": 1099,
+      "estimated_capex_idr": 35121720000.0,
+      "estimated_annual_opex_idr": 8769240000.0
+    }
+  ]
+}

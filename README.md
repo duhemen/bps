@@ -48,6 +48,22 @@ Melalui pergeseran dari pusat data konvensional ke klaster *Mini-PC AI*, kuantis
 
 ---
 
+# ⚙️ Operasional & Deployment (`ops_deployment/`)
+
+Direktori ini memuat spesifikasi, skrip simulasi, dan pola kendali operasional untuk menggelar serta memelihara infrastruktur **Bot Polisi Siber (BPS)** di lapangan.
+
+## Subdirektori
+* **`zero_touch_ota/`** — Mekanisme pembaruan sistem dan model secara otomatis berbasis partisi *immutable A/B*, verifikasi integritas kriptografis, dan *rollback* aman.
+* **`telemetry_power_monitor/`** — Pemantauan konsumsi daya, kondisi termal, dan status catu daya lokal guna mendukung *graceful degradation* serta *island-mode*.
+* **`fiscal_simulators/`** — Skrip dan model kalkulasi anggaran (CAPEX/OPEX), alokasi *spares pool* (15%), dan proyeksi kebutuhan simpul lintas zona.
+
+## Prinsip Operasional Utama
+1. **Keamanan Pembaruan (*Fail-Safe OTA*):** Pembaruan tidak boleh mematikan simpul di lapangan; kegagalan verifikasi atau *health-check* harus mengembalikan sistem ke slot *A/B* sebelumnya.
+2. **Kesadaran Daya & Ketahanan Lokal:** Simpul harus mampu menyesuaikan beban kerja saat daya terbatas atau koneksi terputus tanpa kehilangan fungsi inti keamanan.
+3. **Transparansi Perhitungan Fiskal:** Asumsi biaya, jumlah simpul, dan cadangan perangkat keras harus terdokumentasi dan dapat disimulasikan ulang secara terbuka.
+
+---
+
 ## 🗺️ Peta Jalan Implementasi (5 Tahun — *Software-First*)
 
 * **Fase 1 (Tahun 1):** Pengembangan inti *Bot Polisi Siber*, *Trias Politika Algoritma*, protokol privasi *Private Set Intersection (PSI)*, serta pengujian kuantisasi *on-device* 1,58-bit (*BitNet*) pada ponsel RAM 4–6 GB.

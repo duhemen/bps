@@ -1,0 +1,5 @@
+tier_id,label,active_nodes,spares_nodes,total_provisioned_units,capex_idr,annual_opex_idr,multi_year_opex_idr
+tier1_province,Tier 1 - Klaster Provinsi,38,6,44,11950000000,1824000000,9120000000
+tier2_regency,Tier 2 - Simpul Kab/Kota,514,78,592,29210000000,6168000000,30840000000
+tier3_district,Tier 3 - Edge Kecamatan,7288,1094,8382,115160000000,26236800000,131184000000
+tier4_village,Tier 4 - Gateway Desa/Kelurahan,83763,12565,96328,282701500000,75386700000,376933500000

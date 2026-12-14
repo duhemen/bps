@@ -1,0 +1,30 @@
+{
+  "node_id": "bps-kalteng-t3-001",
+  "zone": "zona_kalimantan",
+  "tier": "tier3_district",
+  "thresholds": {
+    "conserve_battery_pct": 60,
+    "survival_battery_pct": 30,
+    "max_temp_c": 75.0
+  },
+  "profiles": {
+    "NORMAL": {
+      "telemetry_interval_sec": 30,
+      "background_sync": true,
+      "model_mode": "full_quantized",
+      "non_essential_modules": "enabled"
+    },
+    "CONSERVE": {
+      "telemetry_interval_sec": 120,
+      "background_sync": false,
+      "model_mode": "frugal_priority",
+      "non_essential_modules": "throttled"
+    },
+    "SURVIVAL_ISLAND": {
+      "telemetry_interval_sec": 300,
+      "background_sync": false,
+      "model_mode": "core_guard_only",
+      "non_essential_modules": "suspended"
+    }
+  }
+}

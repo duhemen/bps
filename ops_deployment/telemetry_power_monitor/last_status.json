@@ -1,0 +1,22 @@
+{
+  "node_id": "bps-kalteng-t3-001",
+  "zone": "zona_kalimantan",
+  "tier": "tier3_district",
+  "reading": {
+    "battery_pct": 45.0,
+    "power_watts": 7.0,
+    "temp_c": 58.0,
+    "power_source": "solar",
+    "island_mode": false
+  },
+  "selected_mode": "CONSERVE",
+  "profile_config": {
+    "telemetry_interval_sec": 120,
+    "background_sync": false,
+    "model_mode": "frugal_priority",
+    "non_essential_modules": "throttled"
+  },
+  "reasons": [
+    "baterai 45.0% < 60.0%"
+  ]
+}
