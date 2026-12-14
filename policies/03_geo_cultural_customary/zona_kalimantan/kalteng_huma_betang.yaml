@@ -1,0 +1,41 @@
+policy_id: "ANSI-GF-ID-KTG-003"
+version: "1.0.0"
+layer: 3
+layer_name: "geo_cultural_customary"
+precedence_mode: "subsidiarity_within_upper_bounds"
+inherits_from:
+  - "layer_1_universal_baseline"
+  - "layer_2_national_regulatory"
+
+geo_fence:
+  zone: "zona_kalimantan"
+  province: "kalimantan_tengah"
+  geometry_type: "multipolygon_ref"
+  boundary_ref: "geo/id_kalimantan_tengah.geojson"
+  radius_cell_meters:
+    urban: 500
+    rural_archipelago: 2000
+
+cultural_context:
+  primary_values:
+    - "huma_betang_harmony"
+    - "customary_dispute_resolution"
+  local_lexicon_vector_db: "vectors/kalteng_dayak_malay_lexicon_v1.faiss"
+  provocation_patterns:
+    - category: "inter_ethnic_hoax"
+      sensitivity: "high"
+      requires_multi_agent_debate: true
+      human_in_the_loop_on_borderline: true
+
+overrides_allowed:
+  - target: "false_positive_threshold"
+    condition: "dialect_or_customary_idiom_matched"
+    max_adjustment: 0.25
+  - target: "layer_1_universal_baseline"
+    allowed: false
+  - target: "layer_2_national_regulatory"
+    allowed: false
+
+audit:
+  log_to_watchdog: true
+  immutable_ledger: true

@@ -1,0 +1,25 @@
+policy_id: "ANSI-GF-USER-PROFILE-004"
+version: "1.0.0"
+layer: 4
+layer_name: "household_profile"
+inherits_from:
+  - "layer_1_universal_baseline"
+  - "layer_2_national_regulatory"
+  - "layer_3_geo_cultural_customary"
+parent_constraints:
+  - "layer_1_universal_baseline"
+  - "layer_2_national_regulatory"
+  - "layer_3_geo_cultural_customary"
+
+profile:
+  device_role: "byod_guardian_volunteer" # standard_user | byod_guardian_volunteer
+  ram_tier_gb: 4
+  privacy_mode:
+    use_psi_oprf: true
+    pseudonymous_attestation: true
+  content_guard:
+    hoax_link_check: true
+    phishing_guard: true
+    family_strictness: "balanced" # permissive | balanced | strict
+  allowed_deviation_from_parent:
+    max_relaxation_delta: 0.0 # Tidak boleh melonggarkan batas keamanan/hukum lapisan atas

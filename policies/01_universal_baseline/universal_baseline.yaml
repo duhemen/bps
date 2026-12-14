@@ -1,0 +1,24 @@
+policy_id: "ANSI-GF-UB-001"
+version: "1.0.0"
+layer: 1
+layer_name: "universal_baseline"
+overridable: false
+
+non_overridable_boundaries:
+  - category: "cyber_terrorism_prevention"
+    enforcement: "strict_block_and_escalate"
+  - category: "child_exploitation_prevention"
+    enforcement: "strict_block_and_escalate"
+  - category: "cross_border_financial_crime_prevention"
+    enforcement: "strict_block_and_escalate"
+
+precedence_rules:
+  collision_resolution: "lex_superior"
+  allow_lower_layer_relaxation: false
+  applies_in_island_mode: true
+
+audit_and_integrity:
+  log_to_watchdog: true
+  immutable_ledger: true
+  require_cryptographic_checksum_on_update: true
+  require_rollback_on_health_failure: true

@@ -1,0 +1,17 @@
+{
+  "timestamp_utc": "2026-12-14T07:00:57.939680+00:00",
+  "analysis_window_hours": 24,
+  "total_entries_analyzed": 2,
+  "ruling_distribution": {
+    "COMPLIANT_WITH_CONSTRAINTS": 2
+  },
+  "power_mode_distribution": {
+    "CONSERVE": 2
+  },
+  "island_mode_frequency": 0,
+  "drift_detected": true,
+  "recommendations": [
+    "Tingkat mode CONSERVE tinggi (100.0%). Pertimbangkan peninjauan ulang kebijakan daya atau pemeriksaan hardware sensor.",
+    "Eskalasi WATCHDOG sering terjadi (100.0%). Pertimbangkan untuk melonggarkan batas (relaxation delta) pada lapisan kebijakan lokal sesuai konteks Huma Betang."
+  ]
+}

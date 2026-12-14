@@ -1,0 +1,16 @@
+{
+  "node_id": "bps-kalteng-t3-001",
+  "zone": "zona_kalimantan",
+  "tier": "tier3_district",
+  "power_mode": "CONSERVE",
+  "island_mode": false,
+  "layers_complete": true,
+  "zone_policy_present": true,
+  "ruling": "COMPLIANT_WITH_CONSTRAINTS",
+  "escalation_path": "WATCHDOG_AND_DEGRADED_GUARD",
+  "findings": [
+    "Lex Superior aktif: Lapisan 1 dan Lapisan 2 melingkupi aturan di bawahnya.",
+    "Subsidiaritas aktif untuk zona 'zona_kalimantan' di dalam batas lapisan atas.",
+    "Profil Lapisan 4 dibatasi agar tidak melonggarkan aturan Lapisan 1-3."
+  ]
+}

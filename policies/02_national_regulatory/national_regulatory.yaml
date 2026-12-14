@@ -1,0 +1,30 @@
+policy_id: "ANSI-GF-NR-002"
+version: "1.0.0"
+layer: 2
+layer_name: "national_regulatory"
+jurisdiction: "NKRI"
+inherits_from:
+  - "layer_1_universal_baseline"
+overridable_by_lower_layers: false
+
+national_frameworks:
+  - framework: "UU_27_2022_PDP"
+    description: "Pelindungan Data Pribadi sesuai ketentuan hukum nasional Republik Indonesia"
+    minimization_required: true
+    purpose_limitation_required: true
+    lawful_basis_and_consent_required: true
+  - framework: "NATIONAL_CYBER_AND_AUTHORITY_GUIDELINES"
+    description: "Kepatuhan terhadap regulasi nasional dan pedoman otoritas berwenang di NKRI"
+    applies_across_all_tiers: true
+
+precedence_rules:
+  collision_with_layer_1: "lex_superior_layer_1_wins"
+  collision_with_lower_layers: "layer_2_prevails_over_layers_3_and_4"
+  escalate_violations_to:
+    - "dewan_hakim_multi_agen"
+    - "zero_interest_watchdog"
+
+audit_and_compliance:
+  log_to_watchdog: true
+  immutable_ledger: true
+  retain_audit_trail_in_island_mode: true

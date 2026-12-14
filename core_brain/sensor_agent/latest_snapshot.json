@@ -1,0 +1,19 @@
+{
+  "node_id": "bps-kalteng-t3-001",
+  "zone": "zona_kalimantan",
+  "tier": "tier3_district",
+  "power_mode": "CONSERVE",
+  "battery_pct": 45.0,
+  "temp_c": 58.0,
+  "power_source": "solar",
+  "island_mode": false,
+  "policy_layers_detected": [
+    "01_universal_baseline",
+    "02_national_regulatory",
+    "03_geo_cultural_customary",
+    "04_household_profile_schema"
+  ],
+  "reasons": [
+    "baterai 45.0% < 60.0%"
+  ]
+}
